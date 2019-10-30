@@ -19,7 +19,7 @@
 
 * Buscar direcciones en exploradores de bloques externos
 * Tor
-* * Cambiar identidades cada búsqueda
+      * Cambiar identidades cada búsqueda
 
 * Address look up on external block explorers
 * Tor 
