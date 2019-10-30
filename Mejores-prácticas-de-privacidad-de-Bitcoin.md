@@ -1,21 +1,21 @@
-Cuando se trata de privacidad en la cadena de bloques de Bitcoin, todavía queda trabajo por hacer. Samourai Wallet está haciendo grandes progresos, pero siempre será una batalla mantenerse por delante de los fisgones de blockchain. A continuación hay una lista de las mejores prácticas y posibles Pitt-falls a las que uno debe estar atento.
+Cuando se trata de privacidad en la cadena de bloques de Bitcoin, todavía queda trabajo por hacer. Samourai Wallet está haciendo grandes progresos, pero siempre será una batalla mantenerse por delante de los fisgones de blockchain. A continuación hay una lista de las mejores prácticas y posibles trampas a las que uno debe estar atento.
 
 ### **Tabla de contenidos**
 
-1. Block Explorers
-2. Information Leaks
+1. Exploradores de Bloques
+2. Fugas de información
 3. Key Privacy Heuristics
-4. Purchase and Sell Bitcoin
-5. Sending and Receiving
-6. Other Guides
+4. Comprar y vender Bitcoin
+5. Mandar y recibir
+6. Otras guías
 
 
-### **1. Block Explorers**
+### **1. Exploradores de Bloques**
 [OXT](https://oxt.me/)
 
 [KYCP](https://www.kycp.org)
 
-Blockstream
+[Blockstream](https://blockstream.info/)
 
 Address look up on external block explorers
 Tor
