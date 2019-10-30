@@ -11,7 +11,7 @@ Cuando se trata de privacidad en la cadena de bloques de Bitcoin, todavía queda
 
 
 ### **1. Block Explorers**
-[OXT](oxr.me)
+[OXT](https://oxt.me/)
 
 KYCP
 
