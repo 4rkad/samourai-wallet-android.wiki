@@ -17,9 +17,13 @@ Cuando se trata de privacidad en la cadena de bloques de Bitcoin, todavía queda
 
 [Blockstream](https://blockstream.info/)
 
-Address look up on external block explorers
-Tor
-Switch Identities each search
+Buscar direcciones en exploradores de bloques externos
+Colina
+Cambiar identidades cada búsqueda
+
+* Address look up on external block explorers
+* Tor 
+      * Switch Identities each search
 2. Information Leaks
 What info you dox and to who?
 
