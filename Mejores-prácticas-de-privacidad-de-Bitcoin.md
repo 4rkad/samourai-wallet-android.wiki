@@ -9,7 +9,8 @@ Cuando se trata de privacidad en la cadena de bloques de Bitcoin, todavía queda
 5. Sending and Receiving
 6. Other Guides
 
-1. Block Explorers
+
+### **1. Block Explorers**
 OXT
 
 KYCP
