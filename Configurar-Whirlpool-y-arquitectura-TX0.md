@@ -1,0 +1,1 @@
+Configurar Whirlpool y arquitectura TX0
