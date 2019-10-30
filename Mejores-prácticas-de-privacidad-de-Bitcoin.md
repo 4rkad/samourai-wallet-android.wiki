@@ -4,7 +4,7 @@
 
 1. Exploradores de Bloques
 2. Fugas de información
-3. Key Privacy Heuristics
+3. Heurísticas clave para la privacidad
 4. Comprar y vender Bitcoin
 5. Mandar y recibir
 6. Otras guías
