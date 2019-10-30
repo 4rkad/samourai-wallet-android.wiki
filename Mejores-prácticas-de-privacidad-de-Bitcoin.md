@@ -18,8 +18,8 @@ Cuando se trata de privacidad en la cadena de bloques de Bitcoin, todavía queda
 [Blockstream](https://blockstream.info/)
 
 * Buscar direcciones en exploradores de bloques externos
-* Colina
-* * Cambiar identidades cada búsqueda
+* Tor
+ * Cambiar identidades cada búsqueda
 
 * Address look up on external block explorers
 * Tor 
