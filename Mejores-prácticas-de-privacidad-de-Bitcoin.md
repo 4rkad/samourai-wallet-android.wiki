@@ -1,4 +1,4 @@
-Cuando se trata de privacidad en la cadena de bloques de Bitcoin, todavía queda trabajo por hacer. Samourai Wallet está haciendo grandes progresos, pero siempre será una batalla mantenerse por delante de los fisgones de blockchain. A continuación hay una lista de las mejores prácticas y posibles trampas a las que uno debe estar atento.
+* Cuando se trata de privacidad en la cadena de bloques de Bitcoin, todavía queda trabajo por hacer. Samourai Wallet está haciendo grandes progresos, pero siempre será una batalla mantenerse por delante de los fisgones de blockchain. A continuación hay una lista de las mejores prácticas y posibles trampas a las que uno debe estar atento.
 
 ### **Tabla de contenidos**
 
@@ -19,7 +19,7 @@ Cuando se trata de privacidad en la cadena de bloques de Bitcoin, todavía queda
 
 * Buscar direcciones en exploradores de bloques externos
 * Tor
- * Cambiar identidades cada búsqueda
+* * Cambiar identidades cada búsqueda
 
 * Address look up on external block explorers
 * Tor 
