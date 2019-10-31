@@ -108,7 +108,7 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 ***
 
 * **P: ¿Qué es Ricochet? ¿mejora mi privacidad?**
-* A: Ricochet no mejora tu privacidad. Los intercambios a veces pueden poner en la lista negra o "congelar" tus bitcoins cuando ven un coinjoin en tu historial de transacciones. Ricochet tiene como objetivo resolver estos problemas al poner distancia entre tu y el intercambio agregando saltos a tu transacción. También hay un ricochet escalonado que deja una mejor huella y se ve mas realista en la cadena de bloques (lleva más tiempo que el Ricochet normal). Se recomienda usar Ricochet cuando envíes bitcoin a un intercambio.
+* R: Ricochet no mejora tu privacidad. Los intercambios a veces pueden poner en la lista negra o "congelar" tus bitcoins cuando ven un coinjoin en tu historial de transacciones. Ricochet tiene como objetivo resolver estos problemas al poner distancia entre tu y el intercambio agregando saltos a tu transacción. También hay un ricochet escalonado que deja una mejor huella y se ve mas realista en la cadena de bloques (lleva más tiempo que el Ricochet normal). Se recomienda usar Ricochet cuando envíes bitcoin a un intercambio.
 
 ***
 
@@ -242,7 +242,7 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
    * Escribe tu semilla de 12 palabras                      
    * Escribe tu passphrase BIP39 en la pantalla 'Extensión de semilla'
    * Tipo de direcciones: 'segwit nativo (p2wpkh)'
-   * Sustituye la ruta de derivación sugerida con: m/84'/0/2147483646'(no omita el carácter' final)
+   * Sustituye la ruta de derivación sugerida con: m/84'/0/2147483646'(no omitas el carácter ' final)
    * Pon una contraseña. Necesitará esta contraseña para abrir tu cartera cuando uses Electrum.
 
 ***
@@ -252,9 +252,9 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
    * Ningún fondo está riesgo si guardas tus claves privadas. Esto depende solo de ti.
    * Cuando uses CLI / GUI, asegúrate de usar un dispositivo personal de confianza y de que tengas una buena higiene en la red.
    * Al iniciar Whirlpool la primera vez debes importar el payload code proveniente de tu cartera móvil. Ésta es información cifrada necesaria para firmar, como las claves privadas.Este paso se realiza solo una vez tras el inicio de Whirlpool.
-   * Al iniciar Whirlpool, tu contraseña (passphrase) descifra dicho payload importado y se deriva la semilla de la cartera, el passphrase se descarta del uso para la ejecución actual.
+   * Al iniciar Whirlpool, tu contraseña (passphrase) descifra dicho payload importado y se deriva la semilla de la cartera, el passphrase es descartado del uso para la ejecución actual.
    * Las claves privadas de dirección se derivan de la semilla según cuando es necesario para la firma.
-   * Una vez que cierres el CLI o el GUI, deberás seguir los pasos anteriores (comenzando con introducir la contraseña) una vez que lo arranques de nuevo.
+   * Una vez que cierres el CLI o el GUI, deberás introducir la contraseña (passphrase) una vez que lo arranques de nuevo.
 
 ***
 
