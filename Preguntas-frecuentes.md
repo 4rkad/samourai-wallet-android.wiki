@@ -59,11 +59,11 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 * **P: Si Dojo no funciona correctamente, ¿dónde puedo revisar?**
 * R: Dojo es una pieza de software autosuficiente, si no está funcionando correctamente, lo más probable es que los registros te lo indiquen. Para ejecutar estos registros debe abrir Command, Terminal (Mac) o PowerShell (Windows) y Cambiar Directorios (cd) a donde está su script dojo.sh; es decir, **Documents> dojo_dir> docker> my-dojo**. Una vez allí, puede ejecutar los siguientes comandos para abrir registros:
 
-dojo.sh logs - muestra los registros de todos los contenedores
-dojo.sh logs bitcoind - muestra los registros de bitcoind
-dojo.sh logs db: muestra los registros de la base de datos MySQL
-dojo.sh logs tor - muestra los registros de tor
-dojo.sh logs api - muestra los registros de la API REST (nodejs)
-dojo.sh logs tracker - muestra los registros del rastreador (nodejs)
-dojo.sh logs pushtx - muestra los registros de la API pushTx (nodejs)
-dojo.sh logs pushtx-orchest - muestra los registros del Orchestrator (nodejs)
+* * * dojo.sh logs - muestra los registros de todos los contenedores
+* * * dojo.sh logs bitcoind - muestra los registros de bitcoind
+* * * dojo.sh logs db: muestra los registros de la base de datos MySQL
+* * * dojo.sh logs tor - muestra los registros de tor
+* * * dojo.sh logs api - muestra los registros de la API REST (nodejs)
+* * * dojo.sh logs tracker - muestra los registros del rastreador (nodejs)
+* * * dojo.sh logs pushtx - muestra los registros de la API pushTx (nodejs)
+* * * dojo.sh logs pushtx-orchest - muestra los registros del Orchestrator (nodejs)
