@@ -51,18 +51,19 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 
 ### 2. Dojo
 
-* P: ¿Cuáles son mis opciones para montar un Dojo?
-* R: Puede comprar un nodo Dojo preconfigurado o usar el software de código abierto de Samourai para montarlo con varios dispositivos. Ve a la página de Dojo para más información.
+* **P: ¿Cuáles son mis opciones para montar un Dojo?**
+* R: Puede comprar un nodo Dojo preconfigurado o usar el software de código abierto de Samourai para montarlo con varios dispositivos. Ve a la página de [Dojo](https://github.com/4rkad/samourai-wallet-android/wiki/Nodo-Dojo) para más información.
 
 ***
 
-* P: Si Dojo no parece estar funcionando bien, ¿a dónde voy a revisar?
-* R: Dojo es prácticamente una pieza de software autosuficiente, si no está actuando correctamente, lo más probable es que los registros te lo indiquen. Para ejecutar estos registros debe abrir Comando, Terminal (Mac) o PowerShell (Windows) y Cambiar Directorios (cd) a donde está su script dojo.sh; es decir, Documentos> dojo_dir> docker> my-dojo. Una vez allí, puede ejecutar los siguientes comandos para abrir registros:
-registros de dojo.sh: muestra los registros de todos los contenedores
-dojo.sh registra bitcoind - muestra los registros de bitcoind
+* **P: Si Dojo no funciona correctamente, ¿dónde puedo revisar?**
+* R: Dojo es una pieza de software autosuficiente, si no está funcionando correctamente, lo más probable es que los registros te lo indiquen. Para ejecutar estos registros debe abrir Command, Terminal (Mac) o PowerShell (Windows) y Cambiar Directorios (cd) a donde está su script dojo.sh; es decir, **Documents> dojo_dir> docker> my-dojo**. Una vez allí, puede ejecutar los siguientes comandos para abrir registros:
+
+dojo.sh logs - muestra los registros de todos los contenedores
+dojo.sh logs bitcoind - muestra los registros de bitcoind
 dojo.sh logs db: muestra los registros de la base de datos MySQL
 dojo.sh logs tor - muestra los registros de tor
-dojo.sh logs api: muestra los registros de la API REST (nodejs)
-rastreador de registros de dojo.sh: muestra los registros del rastreador (nodejs)
-dojo.sh logs pushtx: muestra los registros de la API pushTx (nodejs)
-dojo.sh logs pushtx-orchest: muestra los registros del orquestador (nodejs)
+dojo.sh logs api - muestra los registros de la API REST (nodejs)
+dojo.sh logs tracker - muestra los registros del rastreador (nodejs)
+dojo.sh logs pushtx - muestra los registros de la API pushTx (nodejs)
+dojo.sh logs pushtx-orchest - muestra los registros del Orchestrator (nodejs)
