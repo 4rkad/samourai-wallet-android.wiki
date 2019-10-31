@@ -6,7 +6,7 @@
 2. Fugas de información
 3. Heurísticas clave para la privacidad
 4. Comprar y vender Bitcoin
-5. Mandar y recibir
+5. Enviar y recibir
 6. Otras guías
 
 
@@ -19,86 +19,88 @@
 
 * Buscar direcciones en exploradores de bloques externos
 * Tor
-      * * Cambiar identidades cada búsqueda
+      * Cambiar identidades cada búsqueda
 
-* Address look up on external block explorers
-* Tor 
-      * Switch Identities each search
-2. Information Leaks
-What info you dox and to who?
+***
 
-Email notifications - Connecting your email to a bitcoin address or Pub Key could potentially harm your Privacy. It is safe practice to not send this information over email.
+### 2. Fugas de información
 
-Screenshots - Crop out your toolbar; leaks much info (apps you run, timezone, networking state, etc...
+¿Qué información compartes y a quién?
 
-3. Key Privacy Heuristics
-Coin selection - Use a wallet that gives you full control of your UTXO's. This will allow you to utilize and benefit from the best Privacy Practices available.
+   * Notificaciones por correo electrónico: conectar tu correo electrónico a una dirección de bitcoin o clave publica podría dañar tu privacidad. Es una práctica segura no enviar este tipo de información por correo electrónico.
 
-When spending make sure to use Post Mix spending tools or select specific UTXO's to spend
-If you can spend a full UTXO and leave no change that will help with Privacy. Even if your miner fees need to go up some to achieve this, it is worth the expense.
-Merging UTXO's - Merging UTXO's can drastically degrade your privacy on the blockchain. If you are not thoroughly paying attention to where each UTXO started and what it was associated with, you could compromise and potentially link UTXO's that were not associated with your identity to ones that were.
+   * Capturas de pantalla: recorta tu barra de herramientas; pierdes mucha información (aplicaciones que ejecuta, zona horaria, estado de red, etc.)
 
-Separate Wallets - Keep a separate wallet for KYC coins and Non KYC coins
-Label UTXO's - Label UTXO's to manage potential merging issues in the future
-Labeling UTXO's - Make sure and take advantage of transaction labeling. This will help you manage UTXO's.
+***
 
-4. Purchase and Sell Bitcoin
-Cash Transactions - Cash is King and the best way to purchase Bitcoin anonymously. Mixing is still encouraged.
-Exchanges - There are both KYC exchanges and Non KYC exchanges.
-KYC Exchanges - Worst for your privacy and Mixing is a must after purchasing.
-Non KYC Exchanges - Next best to Cash for purchasing Bitcoin. Mixing is encouraged after purchase.
+### 3. Heurísticas clave para la privacidad
+Selección de monedas: use una billetera que le brinde un control total de sus UTXO. Esto le permitirá utilizar y beneficiarse de las mejores prácticas de privacidad disponibles.
+
+Cuando gaste, asegúrese de usar las herramientas de gasto de Post Mix o seleccione UTXO específicos para gastar
+Si puede gastar un UTXO completo y no dejar ningún cambio, eso ayudará con la Privacidad. Incluso si sus tarifas de minero necesitan subir un poco para lograr esto, vale la pena el gasto.
+Fusionar UTXO: la fusión de UTXO puede degradar drásticamente su privacidad en la cadena de bloques. Si no está prestando mucha atención a dónde comenzó cada UTXO y a qué estaba asociado, podría comprometer y potencialmente vincular los UTXO que no estaban asociados con su identidad a los que sí lo estaban.
+
+Carteras separadas: mantenga una billetera separada para monedas KYC y monedas que no sean KYC
+Label UTXO's - Label UTXO's para gestionar posibles problemas de fusión en el futuro
+Etiquetado de UTXO: asegúrese de aprovechar el etiquetado de transacciones. Esto lo ayudará a administrar los UTXO.
+
+4. Compra y vende Bitcoin
+Transacciones en efectivo: el efectivo es el rey y la mejor manera de comprar Bitcoin de forma anónima. Mezclar todavía se recomienda.
+Intercambios: hay intercambios KYC y no KYC.
+Intercambios de KYC: lo peor para su privacidad y la mezcla es imprescindible después de la compra.
+Intercambios que no son de KYC: el siguiente mejor en efectivo para comprar Bitcoin. Se recomienda mezclar después de la compra.
 Bisq
 hodlhodl
-Ricochet Tool - Tool from Samourai to put extra hops via Samourai from your wallet and the exchange.
-Ricochet Information
-Where to Buy from bitcoin-only
+Herramienta Ricochet: herramienta de Samourai para poner saltos adicionales a través de Samourai desde su billetera y el intercambio.
+Información de Ricochet
+Dónde comprar solo desde bitcoin
 
-5. Send and Receive Bitcoin
-PayNyms - Public and sharable ID for sending Stealth Payments.
-PayNym Information
+5. Enviar y recibir Bitcoin
+PayNyms: ID pública y compartible para enviar Stealth Payments.
+Información de PayNym
 PayNym.is
-6. Other Guides
-hodl-Privacy by @6102bitcoin
+6. Otras guías
+hodl-Privacy by @ 6102bitcoin
 
 KYCP
 
 Blockstream
 
-Address look up on external block explorers
-Tor
-Switch Identities each search
-2. Information Leaks
-What info you dox and to who?
+Buscar direcciones en exploradores de bloques externos
+Colina
+Cambiar identidades cada búsqueda
+2. Fugas de información
+¿Qué información tienes y para quién?
 
-Email notifications - Connecting your email to a bitcoin address or Pub Key could potentially harm your Privacy. It is safe practice to not send this information over email.
+Notificaciones por correo electrónico: conectar su correo electrónico a una dirección de bitcoin o clave de publicación podría dañar su privacidad. Es una práctica segura no enviar esta información por correo electrónico.
 
-Screenshots - Crop out your toolbar; leaks much info (apps you run, timezone, networking state, etc...
+Capturas de pantalla: recorta tu barra de herramientas; pierde mucha información (aplicaciones que ejecuta, zona horaria, estado de red, etc.)
 
-3. Key Privacy Heuristics
-Coin selection - Use a wallet that gives you full control of your UTXO's. This will allow you to utilize and benefit from the best Privacy Practices available.
+3. Heurística clave de privacidad
+Selección de monedas: use una billetera que le brinde un control total de sus UTXO. Esto le permitirá utilizar y beneficiarse de las mejores prácticas de privacidad disponibles.
 
-When spending make sure to use Post Mix spending tools or select specific UTXO's to spend
-If you can spend a full UTXO and leave no change that will help with Privacy. Even if your miner fees need to go up some to achieve this, it is worth the expense.
-Merging UTXO's - Merging UTXO's can drastically degrade your privacy on the blockchain. If you are not thoroughly paying attention to where each UTXO started and what it was associated with, you could compromise and potentially link UTXO's that were not associated with your identity to ones that were.
+Cuando gaste, asegúrese de usar las herramientas de gasto de Post Mix o seleccione UTXO específicos para gastar
+Si puede gastar un UTXO completo y no dejar ningún cambio, eso ayudará con la Privacidad. Incluso si sus tarifas de minero necesitan subir un poco para lograr esto, vale la pena el gasto.
+Fusionar UTXO: la fusión de UTXO puede degradar drásticamente su privacidad en la cadena de bloques. Si no está prestando mucha atención a dónde comenzó cada UTXO y a qué estaba asociado, podría comprometer y potencialmente vincular los UTXO que no estaban asociados con su identidad a los que sí lo estaban.
 
-Separate Wallets - Keep a separate wallet for KYC coins and Non KYC coins
-Label UTXO's - Label UTXO's to manage potential merging issues in the future
-Labeling UTXO's - Make sure and take advantage of transaction labeling. This will help you manage UTXO's.
+Carteras separadas: mantenga una billetera separada para monedas KYC y monedas que no sean KYC
+Label UTXO's - Label UTXO's para gestionar posibles problemas de fusión en el futuro
+Etiquetado de UTXO: asegúrese de aprovechar el etiquetado de transacciones. Esto lo ayudará a administrar los UTXO.
 
-4. Purchase and Sell Bitcoin
-Cash Transactions - Cash is King and the best way to purchase Bitcoin anonymously. Mixing is still encouraged.
-Exchanges - There are both KYC exchanges and Non KYC exchanges.
-KYC Exchanges - Worst for your privacy and Mixing is a must after purchasing.
-Non KYC Exchanges - Next best to Cash for purchasing Bitcoin. Mixing is encouraged after purchase.
+4. Compra y vende Bitcoin
+Transacciones en efectivo: el efectivo es el rey y la mejor manera de comprar Bitcoin de forma anónima. Mezclar todavía se recomienda.
+Intercambios: hay intercambios KYC y no KYC.
+Intercambios de KYC: lo peor para su privacidad y la mezcla es imprescindible después de la compra.
+Intercambios que no son de KYC: el siguiente mejor en efectivo para comprar Bitcoin. Se recomienda mezclar después de la compra.
 Bisq
 hodlhodl
-Ricochet Tool - Tool from Samourai to put extra hops via Samourai from your wallet and the exchange.
-Ricochet Information
-Where to Buy from bitcoin-only
+Herramienta Ricochet: herramienta de Samourai para poner saltos adicionales a través de Samourai desde su billetera y el intercambio.
+Información de Ricochet
+Dónde comprar solo desde bitcoin
 
-5. Send and Receive Bitcoin
-PayNyms - Public and sharable ID for sending Stealth Payments.
-PayNym Information
+5. Enviar y recibir Bitcoin
+PayNyms: ID pública y compartible para enviar Stealth Payments.
+Información de PayNym
 PayNym.is
-6. Other Guides
-hodl-Privacy by @6102bitcoin
+6. Otras guías
+hodl-Privacy by @ 6102bitcoin
