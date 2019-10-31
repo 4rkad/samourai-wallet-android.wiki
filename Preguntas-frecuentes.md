@@ -213,12 +213,12 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 ***
 
 * **P: ¿Cómo configuro la GUI de Whirlpool para que funcione en Tor todo el tiempo?**
-* R: Si ejecutas Dojo, Tor es predeterminado y estaría ejecutándose. Si no está ejecutando Dojo, la mejor manera es asegurarse de que Tor se esté ejecutando como un Servicio en tu sistema operativo.
+* R: Si ejecutas Dojo, Tor es predeterminado y estaría ejecutándose. Si no estás ejecutando Dojo, la mejor manera es asegurarte de que Tor se está ejecutando como un Servicio en tu sistema operativo.
 [Instrucciones de OS X](https://2019.www.torproject.org/docs/tor-doc-osx.html.en)
 [Instrucciones de Debian / Ubuntu](https://2019.www.torproject.org/docs/debian.html.en)
 [Instrucciones de Windows](https://www.torproject.org/download/tor/)
    * Descarga Expert Bundle para Windows y sigue la guía de instalación
-   * Instale Tor como un servicio de Windows, simplemente ejecute el comando: C: \ Tor \ tor.exe --service install
+   * Instala Tor como un servicio de Windows, simplemente ejecuta el comando: C: \ Tor \ tor.exe --service install
 
 ***
 
