@@ -199,15 +199,16 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 ***
 
 * **P: ¿Cuántas mezclas son suficientes?**
-* R: Esto es muy subjetivo. Pero 1 mezcla es todo lo que se necesitas para romper el vínculo determinista de tu historial anterior. Sin embargo, con cada mezcla posterior , la privacidad aumenta significativamente. La guía general es apuntar al menos a 3, ¡pero puedes dejar que tus monedas se mezclen hasta que estés listo para gastar!
+* R: Esto es muy subjetivo. Pero 1 mezcla es todo lo que se necesitas para romper el vínculo determinista de tu historial anterior. Sin embargo, con cada mezcla posterior, la privacidad aumenta significativamente. La guía general es apuntar al menos a 3, ¡pero puedes dejar que tus monedas se mezclen hasta que estés listo para gastar!
 
 ***
 
 * **P: ¿Cuál es la diferencia en una configuración de mezcla Whirlpool 3-2 y 4-1?**
 * R: Una mezcla 3-2 hace referencia a 3 Premix UTXO y 2 Freeride UTXO y una mezcla 4-1 hace referencia a 4 Premix UTXO y 1 Freeride UTXO.
-   * 4-1 garantiza un camino anon set a la primera mezcla en cada grupo. 5-0 ya no se activará después de la mezcla inicial en un grupo.
+   * 4-1 garantiza una ruta anon set a la primera mezcla en cada grupo. 5-0 ya no se activará después de la mezcla inicial en un pool.
    * Una mezcla de 4-1 puede suceder si por alguna razón un freerider no fue accesible para registrarse.
-> Lo bueno de Whirlpool es que podemos cambiar rápidamente la arquitectura: pools, denominaciones, solo dojo, composición de las mezclas: 3-2, 4-1, 7-3, SCODEs, en el lado del servidor con un simple archivo de configuración. No se requiere desarrollo. Esto nos permitirá adaptarnos rápidamente a las condiciones del mercado, mientras que la arquitectura tx0 nos protege de los ataques ddos. Deberías ver la cantidad de intentos que ocurren diariamente por ese tipo de cosas
+
+> Lo bueno de Whirlpool es que podemos cambiar rápidamente la arquitectura: pools, denominaciones, solo-dojo, composición de las mezclas: 3-2, 4-1, 7-3, SCODEs, en el lado del servidor con un simple archivo de configuración. No se requiere desarrollo. Esto nos permitirá adaptarnos rápidamente a las condiciones del mercado, mientras que la arquitectura tx0 nos protege de los ataques ddos. Deberías ver la cantidad de intentos que ocurren diariamente por este tipo de cosas.
 
 ***
 
