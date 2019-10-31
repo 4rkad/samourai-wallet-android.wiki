@@ -51,8 +51,8 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 
 ### 2. Dojo
 
-* P: ¿Cuáles son mis opciones para construir un Dojo?
-* R: Puede comprar un nodo Dojo preconstruido o usar el software de código abierto de Samourai para construirlo con varios hardware. Vea la página de Dojo para más información.
+* P: ¿Cuáles son mis opciones para montar un Dojo?
+* R: Puede comprar un nodo Dojo preconfigurado o usar el software de código abierto de Samourai para montarlo con varios dispositivos. Ve a la página de Dojo para más información.
 
 ***
 
