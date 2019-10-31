@@ -253,7 +253,7 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
    * Cuando uses CLI / GUI, asegúrate de usar un dispositivo personal de confianza y de que tengas una buena higiene en la red.
    * Al iniciar Whirlpool la primera vez debes importar el payload code proveniente de tu cartera móvil. Ésta es información cifrada necesaria para firmar, como las claves privadas.Este paso se realiza solo una vez tras el inicio de Whirlpool.
    * Al iniciar Whirlpool, tu contraseña (passphrase) descifra dicho payload importado y se deriva la semilla de la cartera, el passphrase es descartado del uso para la ejecución actual.
-   * Las claves privadas de dirección se derivan de la semilla según cuando es necesario para la firma.
+   * Las claves privadas de dirección se derivan de la semilla cuando sea necesario para la firma.
    * Una vez que cierres el CLI o el GUI, deberás introducir la contraseña (passphrase) una vez que lo arranques de nuevo.
 
 ***
