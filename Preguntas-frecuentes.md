@@ -142,7 +142,7 @@ El espacio de la aplicación en Android está totalmente separado de cualquier o
 * **P: ¿Cuáles son esos métodos post-mix?**
 * R: hay 3 métodos;
     * Stonewall: es una transacción básica que parece un minicoinjoin en la cadena de bloques
-    * Stonewallx2: es un verdader mini-coinjoin donde tu amigo te proporciona entradas.
+    * Stonewallx2: es un verdadero mini-coinjoin donde tu amigo te proporciona entradas.
     * Stowaway: es una transacción especial que se parece a una transacción normal, pero en realidad es un mini-coinjoin conjunto entre tu y tu amigo donde el monto real de la transacción se ofusca en la cadena de bloques.
     * [Más información de Cahoots](https://github.com/PuraVlda/samourai-wallet-android/wiki/Post-Mix-Tools)
 
@@ -151,9 +151,9 @@ El espacio de la aplicación en Android está totalmente separado de cualquier o
 ### 5. Sentinel
 
 * **P: ¿Cuál es la diferencia entre Samourai Wallet y Sentinel?**
-* R: Sentinel es una cartera de bitcoin "solo para ver" para Android e iOS. Esto quiere decir que nunca podrás gastar desde ella pero si podrás recibir. Para utilizarla, debes introducir, en Sentinel, tu XPub, YPub y / o ZPub para vincular tu cartera. Con Sentinel puedes disponer de cualquier cartera siempre que la vincules.
+* R: Sentinel es una cartera de bitcoin "solo para ver" para Android e iOS. Esto quiere decir que nunca podrás gastar desde ella, pero si podrás recibir. Para utilizarla, debes introducir, en Sentinel, tu XPub, YPub y / o ZPub para vincular tu cartera. Puedes disponer de cualquier cartera siempre que la vincules.
 
 ***
 
-P: ¿Puede Sentinel transmitir una transacción de Bitcoin?
-R: Sí, Sentinel puede transmitir una Transacción de Bitcoin parcialmente firmada (PSBT) a través de un código QR o un código Hex. Sentinel NO es una cartera de Bitcoin, por lo tanto, no puede firmar una transacción.
+* **P: ¿Puede Sentinel transmitir una transacción de Bitcoin?**
+* R: Sí, Sentinel puede transmitir una Transacción de Bitcoin parcialmente firmada (PSBT) a través de un código QR o un código Hex. Sentinel NO es una cartera de Bitcoin, por lo tanto, no puede firmar una transacción.
