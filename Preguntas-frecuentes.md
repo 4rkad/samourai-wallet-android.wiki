@@ -98,7 +98,7 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
     * ¡No hagas capturas de pantalla! No la envíes por correo electrónico. Escríbela y trátala como el precioso documento que realmente es
     * Consigue una [Cryptosteel](https://cryptosteel.com/shop/) si estás preocupado por daños por fuego y/o por la conservación a largo plazo de tu semilla en papel.
 
-El espacio de la aplicación en Android está totalmente separado de cualquier otra aplicación. Aislado (a menos que estés ejecutando como root en una rom personalizada. No hagas eso.
+> El espacio de la aplicación en Android está totalmente separado de cualquier otra aplicación. Aislado (a menos que estés ejecutando como root en una rom personalizada. No hagas eso.
 
 
 ***
@@ -182,8 +182,8 @@ El espacio de la aplicación en Android está totalmente separado de cualquier o
 
 ***
 
-P: ¿Qué es un Tx0?
-R: A Tx0 es el desglose inicial de su utxo inicial en pequeñas piezas iguales basado en el tamaño del pool al que se unió. Lo que no se puede mezclar se devuelve al área de depósito y se ve en la cartera móvil. Entonces, por ejemplo, si tienes un utxo de 0.1 BTC que deseas mezclar en el grupo de 0.01. Tendrás 9 nuevos utxos que se pondrán en cola para mezclar. [Más información aquí.](https://github.com/PuraVlda/samourai-wallet-android/wiki/Whirlpool-Setup-and-Tx0-Architecture)
+* **P: ¿Qué es un Tx0?**
+* R: A Tx0 es el desglose inicial de su utxo inicial en pequeñas piezas iguales basado en el tamaño del pool al que se unió. Lo que no se puede mezclar se devuelve al área de depósito y se ve en la cartera móvil. Entonces, por ejemplo, si tienes un utxo de 0.1 BTC que deseas mezclar en el grupo de 0.01. Tendrás 9 nuevos utxos que se pondrán en cola para mezclar. [Más información aquí.](https://github.com/PuraVlda/samourai-wallet-android/wiki/Whirlpool-Setup-and-Tx0-Architecture)
 
 ***
 
@@ -207,44 +207,57 @@ R: A Tx0 es el desglose inicial de su utxo inicial en pequeñas piezas iguales b
 * R: Una mezcla 3-2 hace referencia a 3 Premix UTXO y 2 Freeride UTXO y una mezcla 4-1 hace referencia a 4 Premix UTXO y 1 Freeride UTXO.
    * 4-1 garantiza un camino anon set a la primera mezcla en cada grupo. 5-0 ya no se activará después de la mezcla inicial en un grupo.
    * Una mezcla de 4-1 puede suceder si por alguna razón un freerider no fue accesible para registrarse.
-> Lo bueno de Whirlpool es que podemos cambiar rápidamente la arquitectura: agrupaciones, denominaciones, solo dojo, composición de mezclas: 3-2, 4-1, 7-3, SCODE, en el lado del servidor con un simple archivo de configuración. No se requiere desarrollo. Esto nos permitirá adaptarnos rápidamente a las condiciones del mercado, mientras que la arquitectura tx0 nos protege de los ataques ddos. Deberías ver la cantidad de intentos que hacemos diariamente para ese tipo de cosas
+> Lo bueno de Whirlpool es que podemos cambiar rápidamente la arquitectura: pools, denominaciones, solo dojo, composición de las mezclas: 3-2, 4-1, 7-3, SCODEs, en el lado del servidor con un simple archivo de configuración. No se requiere desarrollo. Esto nos permitirá adaptarnos rápidamente a las condiciones del mercado, mientras que la arquitectura tx0 nos protege de los ataques ddos. Deberías ver la cantidad de intentos que ocurren diariamente por ese tipo de cosas
 
 ***
 
-P: ¿Cómo configuro la GUI de Whirlpool para que funcione en Tor todo el tiempo?
-R: Si ejecuta Dojo, Tor es el predeterminado y estaría ejecutándose. Si no está ejecutando Dojo, la mejor manera es asegurarse de que Tor se esté ejecutando como un Servicio en su sistema operativo.
-Instrucciones de OS X
-Instrucciones de Debian / Ubuntu
-Instrucciones de Windows
-Descarga Expert Bundle para Windows y sigue la guía de instalación
-Instale Tor como un servicio de Windows, simplemente ejecute el comando: C: \ Tor \ tor.exe --service install
+* **P: ¿Cómo configuro la GUI de Whirlpool para que funcione en Tor todo el tiempo?**
+* R: Si ejecutas Dojo, Tor es predeterminado y estaría ejecutándose. Si no está ejecutando Dojo, la mejor manera es asegurarse de que Tor se esté ejecutando como un Servicio en tu sistema operativo.
+[Instrucciones de OS X](https://2019.www.torproject.org/docs/tor-doc-osx.html.en)
+[Instrucciones de Debian / Ubuntu](https://2019.www.torproject.org/docs/debian.html.en)
+[Instrucciones de Windows](https://www.torproject.org/download/tor/)
+   * Descarga Expert Bundle para Windows y sigue la guía de instalación
+   * Instale Tor como un servicio de Windows, simplemente ejecute el comando: C: \ Tor \ tor.exe --service install
 
 ***
 
-P: ¿Cómo puedo instalar y usar GUI Whirlpool y usarlo en Windows?
-A: vea los pasos a continuación:
-Descargue la última versión aquí
-Descargue e instale Samourai Wallet en Android
-Exporte el Blob de texto de emparejamiento de Whirlpool y péguelo en la GUI cuando se le solicite
-Video para referencia aquí
+* **P: ¿Cómo puedo instalar y usar GUI Whirlpool en Windows?**
+* R: Sigue los pasos:
+   * Descarga la última versión [aquí](https://github.com/Samourai-Wallet/whirlpool-gui/releases)
+   * Descarga e instala Samourai Wallet en Android
+   * Exporta el código de texto de emparejamiento de Whirlpool y pégalo en la GUI cuando te lo solicite
+   * Video de referencia [aquí](https://www.youtube.com/watch?v=0FiIGhi3_R0&list=PLIBmWVGQhizIWHyDkY-AzYc-Rn_3zGRct)
 
 ***
 
-P: ¿Cómo restauro mi cuenta de Samourai Wallet Post Mix en Electrum?
-A: vea los pasos a continuación:
-Descargue Electrum aquí y no use ninguna versión anterior a 3.3.4
-Abra Electrum y proporcione un nombre para su billetera Electrum
-Seleccionar billetera estándar
-Seleccione 'Ya tengo una semilla'
-Haga clic en 'Opciones'
-Marque 'Extender esta semilla con palabras personalizadas' y 'Semilla BIP39' (Ignorar la advertencia BIP39)
-Ingrese su mnemónica de 12 palabras
-Ingrese su frase de contraseña BIP39 en la pantalla 'Extensión de semilla'
-Tipo de direcciones: 'nativo segwit (p2wpkh)'
-Anule la ruta de derivación sugerida con: m / 84 '/ 0' / 2147483646 '(no omita el carácter' final)
-Proporcione una contraseña. Necesitará esta contraseña para abrir su billetera cuando use Electrum.
-P: ¿Cómo se realiza la firma de transacciones en la CLI / GUI de Whirlpool sin la intervención del usuario y están en riesgo los fondos?
-A: por favor múltiples declaraciones a continuación:
-Ningún fondo no es tan riesgoso como siempre mantiene sus claves privadas. Esto supone que practica la práctica de billetera segura.
-Cuando use CLI / GUI, asegúrese de que se use en un dispositivo de confianza propio y de que se use una buena higiene de la red.
-Al inicializar Whirlpool la primera vez que debe importar una carga útil proveniente de su billetera móvil, esta es información cifrada necesaria para firmar, como las claves privadas.
+* **P: ¿Cómo restauro mi cuenta de Samourai Wallet Post Mix en Electrum?**
+* R: Sigue los siguientes pasos:
+    * Descarga Electrum [aquí](https://electrum.org/#download) y no uses ninguna versión anterior a 3.3.4 (verifica siempre las firmas)
+   * Abre Electrum y pon un nombre para tu cartera Electrum
+   * Selecciona billetera estándar
+   * Selecciona 'Ya tengo una semilla'
+   * Haz clic en 'Opciones'
+   * Marca 'Extender esta semilla con palabras personalizadas' y 'Semilla BIP39' (Ignora la advertencia BIP39)
+   * Escribe tu semilla de 12 palabras                      
+   * Escribe tu passphrase BIP39 en la pantalla 'Extensión de semilla'
+   * Tipo de direcciones: 'segwit nativo (p2wpkh)'
+   * Sustituye la ruta de derivación sugerida con: m/84'/0/2147483646'(no omita el carácter' final)
+   * Pon una contraseña. Necesitará esta contraseña para abrir tu cartera cuando uses Electrum.
+
+***
+
+* **P: ¿Cómo se realiza la firma de transacciones en la CLI / GUI de Whirlpool sin la intervención del usuario? ¿están en riesgo los fondos?**
+* R: Algunas declaraciones a continuación:
+   * Ningún fondo está riesgo si guardas tus claves privadas. Esto depende solo de ti.
+   * Cuando uses CLI / GUI, asegúrate de usar un dispositivo personal de confianza y de que tengas una buena higiene en la red.
+   * Al iniciar Whirlpool la primera vez debes importar el payload code proveniente de tu cartera móvil. Ésta es información cifrada necesaria para firmar, como las claves privadas.Este paso se realiza solo una vez tras el inicio de Whirlpool.
+   * Al iniciar Whirlpool, tu contraseña (passphrase) descifra dicho payload importado y se deriva la semilla de la cartera, el passphrase se descarta del uso para la ejecución actual.
+   * Las claves privadas de dirección se derivan de la semilla según cuando es necesario para la firma.
+   * Una vez que cierres el CLI o el GUI, deberás seguir los pasos anteriores (comenzando con introducir la contraseña) una vez que lo arranques de nuevo.
+
+***
+
+**P: ¿Las instrucciones de Whirlpool están traducidas a otros idiomas?**
+R: Sí, los miembros de la comunidad están ayudando con esto mientras hablamos. A continuación se detalla lo que está disponible (se irá actualizando):
+Cómo usar Whirlpool en español [aquí](https://medium.com/@Multicripto/c%C3%B3mo-hacer-coinjoin-en-whirlpool-con-samourai-wallet-bc5b599f87b8) 
+ 
