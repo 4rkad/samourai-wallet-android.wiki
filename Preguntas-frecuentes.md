@@ -1,4 +1,4 @@
-### Tabla de Contenidos
+## Tabla de Contenidos
 * General
 * Dojo
 * cartera móvil
