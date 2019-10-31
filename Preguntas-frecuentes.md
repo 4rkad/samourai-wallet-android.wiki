@@ -157,3 +157,94 @@ El espacio de la aplicación en Android está totalmente separado de cualquier o
 
 * **P: ¿Puede Sentinel transmitir una transacción de Bitcoin?**
 * R: Sí, Sentinel puede transmitir una Transacción de Bitcoin parcialmente firmada (PSBT) a través de un código QR o un código Hex. Sentinel NO es una cartera de Bitcoin, por lo tanto, no puede firmar una transacción.
+
+***
+
+### 6. Whirlpool
+
+* **P: ¿Qué es Whirlpool?**
+* A: Whirlpool es la implementación de Samourai de Zero-Link coinjoin
+
+***
+
+P: ¿Qué es un coinjoin?
+R: Es una transacción en la que las personas contribuyen con entradas y salidas, ayuda a romper las herramientas de análisis de la cadena, le brinda privacidad y hace que el ecosistema de bitcoin sea más fungible
+
+***
+
+P: ¿Cuál es la diferencia en Whirlpool y Wasabi?
+A: respuesta articulada por LaurentMT
+
+***
+
+P: ¿Cómo funciona Whirlpool?
+R: Whirlpool funciona combinando su billetera móvil con la GUI de escritorio / cliente de línea de comandos (CLI) de Whirlpool. Hay efectivamente 4 fases del proceso de mezcla: depósito, Tx0, premezcla y postmezcla. El proceso comienza con la creación de un Tx0. Después del Tx0, todos los nuevos uxtos disponibles para mezclar pasan al estado Premezcla. Después de ser mezclado con otros 4 pares, se crea un nuevo utxo y se mueve al estado Post-Mix.
+
+***
+
+P: ¿Qué es un Tx0?
+R: A Tx0 es el desglose inicial de su uxto inicial en pequeñas piezas iguales en función del tamaño del grupo al que se unió. Lo que no se puede mezclar se devuelve al área de depósito y se ve en la billetera móvil. Entonces, por ejemplo, si tiene un utxo de 0.1 BTC que desea mezclar en el grupo de 0.01. Tendrás 9 nuevos utxos que se pondrán en cola para mezclar. Más información aquí.
+
+***
+
+P: ¿Cuál es la estructura de tarifas de Whirlpool?
+R: Usted paga una tarifa única del 5% del grupo. Además, cada nuevo utxo de premezcla creado requiere que pague la tarifa de minero * 0.01 pool = 0.0005 BTC + tarifas de minero * 0.05 pool = 0.0025 BTC + tarifas de minero * 0.5 pool = 0.025 BTC + tarifas de minero
+Para tarifas de minero, tome el ejemplo de 9 utxos premezclados recientemente creados. Pagaría la tarifa de mezcla de una sola vez 0.0005 + tarifas de minería (digamos 1 sat / b) x 9. Más información aquí
+
+***
+
+P: ¿Tengo que pagar las tarifas por cada mezcla?
+A: no! Una vez que se mueve al estado Post-Mix, su utxo se considera un free-rider y se mezclará de forma gratuita para cada mezcla después de eso. Esto se debe a que los premezcladores pagan todas las tarifas del minero. De ahí el término free-rider.
+
+***
+
+P: ¿Cuántas mezclas son suficientes?
+A: Esto es muy subjetivo. Pero 1 mezcla es todo lo que se necesita para romper el vínculo determinista de su historial anterior. Sin embargo, con cada combinación posterior después de usted, la privacidad aumenta significativamente. La guía general es apuntar al menos a 3, ¡pero puedes dejar que tus monedas se mezclen hasta que estés listo para gastar!
+
+***
+
+P: ¿Cuál es la diferencia en una configuración de mezcla Whirlpool 3-2 y 4-1?
+R: Una mezcla 3-2 hace referencia a 3 Premix UTXO y 2 Freeride UTXO y una mezcla 4-1 hace referencia a 4 Premix UTXO y 1 Freeride UTXO.
+4-1 garantiza un camino anon set a la primera mezcla en cada grupo. 5-0 ya no se activará después de la mezcla inicial en un grupo.
+Una mezcla de 4-1 puede suceder si por alguna razón un freerider no fue accesible para registrarse.
+Lo bueno de Whirlpool es que podemos cambiar rápidamente la arquitectura: agrupaciones, denominaciones, solo dojo, composición de mezclas: 3-2, 4-1, 7-3, SCODE, en el lado del servidor con un simple archivo de configuración. No se requiere desarrollo. Esto nos permitirá adaptarnos rápidamente a las condiciones del mercado, mientras que la arquitectura tx0 nos protege de los ataques ddos. Deberías ver la cantidad de intentos que hacemos diariamente para ese tipo de cosas
+
+***
+
+P: ¿Cómo configuro la GUI de Whirlpool para que funcione en Tor todo el tiempo?
+R: Si ejecuta Dojo, Tor es el predeterminado y estaría ejecutándose. Si no está ejecutando Dojo, la mejor manera es asegurarse de que Tor se esté ejecutando como un Servicio en su sistema operativo.
+Instrucciones de OS X
+Instrucciones de Debian / Ubuntu
+Instrucciones de Windows
+Descarga Expert Bundle para Windows y sigue la guía de instalación
+Instale Tor como un servicio de Windows, simplemente ejecute el comando: C: \ Tor \ tor.exe --service install
+
+***
+
+P: ¿Cómo puedo instalar y usar GUI Whirlpool y usarlo en Windows?
+A: vea los pasos a continuación:
+Descargue la última versión aquí
+Descargue e instale Samourai Wallet en Android
+Exporte el Blob de texto de emparejamiento de Whirlpool y péguelo en la GUI cuando se le solicite
+Video para referencia aquí
+
+***
+
+P: ¿Cómo restauro mi cuenta de Samourai Wallet Post Mix en Electrum?
+A: vea los pasos a continuación:
+Descargue Electrum aquí y no use ninguna versión anterior a 3.3.4
+Abra Electrum y proporcione un nombre para su billetera Electrum
+Seleccionar billetera estándar
+Seleccione 'Ya tengo una semilla'
+Haga clic en 'Opciones'
+Marque 'Extender esta semilla con palabras personalizadas' y 'Semilla BIP39' (Ignorar la advertencia BIP39)
+Ingrese su mnemónica de 12 palabras
+Ingrese su frase de contraseña BIP39 en la pantalla 'Extensión de semilla'
+Tipo de direcciones: 'nativo segwit (p2wpkh)'
+Anule la ruta de derivación sugerida con: m / 84 '/ 0' / 2147483646 '(no omita el carácter' final)
+Proporcione una contraseña. Necesitará esta contraseña para abrir su billetera cuando use Electrum.
+P: ¿Cómo se realiza la firma de transacciones en la CLI / GUI de Whirlpool sin la intervención del usuario y están en riesgo los fondos?
+A: por favor múltiples declaraciones a continuación:
+Ningún fondo no es tan riesgoso como siempre mantiene sus claves privadas. Esto supone que practica la práctica de billetera segura.
+Cuando use CLI / GUI, asegúrese de que se use en un dispositivo de confianza propio y de que se use una buena higiene de la red.
+Al inicializar Whirlpool la primera vez que debe importar una carga útil proveniente de su billetera móvil, esta es información cifrada necesaria para firmar, como las claves privadas.
