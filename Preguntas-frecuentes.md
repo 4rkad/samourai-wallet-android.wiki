@@ -77,24 +77,24 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 
 ***
 
-**P: ¿Cuándo llegará Samourai Wallet a iOS?**
-R: "Es muy difícil encontrar desarrolladores en iOS con experiencia que entiendan Bitcoin, que esté dispuesto a trabajar como el resto de nosotros (por pasión, sin fines de lucro en este momento) y que sean lo suficientemente confiables como para quedarse. Está siendo todo un desafío. Sentinel iOS estará disponible pronto. Pero hay que escribir muchas cosas desde cero. Cada cartera iOS es solo un puente de JavaScript. Para nosotros eso no es aceptable. Por lo tanto, será liberado cuando esté listo, y no un día antes ". - SW
+* **P: ¿Cuándo llegará Samourai Wallet a iOS?**
+* R: "Es muy difícil encontrar desarrolladores en iOS con experiencia que entiendan Bitcoin, que esté dispuesto a trabajar como el resto de nosotros (por pasión, sin fines de lucro en este momento) y que sean lo suficientemente confiables como para quedarse. Está siendo todo un desafío. Sentinel iOS estará disponible pronto. Pero hay que escribir muchas cosas desde cero. Cada cartera iOS es solo un puente de JavaScript. Para nosotros eso no es aceptable. Por lo tanto, será liberado cuando esté listo, y no un día antes ". - SW
 
 ***
 
-**P: ¿Es Samourai Wallet compatible con hardware wallets?**
-R: En este momento, Samourai Wallet no es compatible con hardware wallets, pero si con [Opendime](https://opendime.com/). Puedes encontrar más información sobre la compatibilidad de Opendime [aquí](https://samouraiwallet.com/opendime). Puede haber una futura integración de transacciones de Bitcoin parcialmente firmadas (PSBT) en el futuro.
+* **P: ¿Es Samourai Wallet compatible con hardware wallets?**
+* R: En este momento, Samourai Wallet no es compatible con hardware wallets, pero si con [Opendime](https://opendime.com/). Puedes encontrar más información sobre la compatibilidad de Opendime [aquí](https://samouraiwallet.com/opendime). Puede haber una futura integración de transacciones de Bitcoin parcialmente firmadas (PSBT) en el futuro.
 
 ***
 
-**P: ¿Qué hago si necesito ayuda?**
-R: Envía un correo electrónico a [support@samouraiwallet.com](support@samouraiwallet.com), allí podrán ayudar y analizar tu situación particular. Para agilizar las cosas, puede incluir una copia de seguridad de soporte en su correo electrónico para Ayuda. puedes encontrar esto en configuración> solución de problemas> enviar copia de seguridad al Soporte técnico.
+* **P: ¿Qué hago si necesito ayuda?**
+* R: Envía un correo electrónico a [support@samouraiwallet.com](support@samouraiwallet.com), allí podrán ayudar y analizar tu situación particular. Para agilizar las cosas, puede incluir una copia de seguridad de soporte en su correo electrónico para Ayuda. puedes encontrar esto en configuración> solución de problemas> enviar copia de seguridad al Soporte técnico.
 
 ***
 
-**P: ¿Cuál es la mejor manera de hacer una copia de seguridad de la semilla en Samourai Wallet?**
-R: Hay muchas opciones para hacer una copia de seguridad de una semilla. Estas son algunas pautas que seguimos:
-   * Al hacer una copia de seguridad de su semilla, debes hacerlas fuera de línea como escribirla o disponer de una [Cryptosteel](https://cryptosteel.com/shop/)
+* **P: ¿Cuál es la mejor manera de hacer una copia de seguridad de la semilla en Samourai Wallet?**
+* R: Hay muchas opciones para hacer una copia de seguridad de una semilla. Estas son algunas pautas que seguimos:
+    * Al hacer una copia de seguridad de su semilla, debes hacerlas fuera de línea como escribirla o disponer de una [Cryptosteel](https://cryptosteel.com/shop/)
 ¡No hagas capturas de pantalla! No la envíes por correo electrónico. Escríbelo y trátalo como el precioso documento que es
    * Consigue [Cryptosteel](https://cryptosteel.com/shop/) si estás preocupado por daños por fuego o la viabilidad a largo plazo de su semilla en papel.
 
@@ -103,17 +103,17 @@ El espacio de la aplicación en Android está totalmente separado de cualquier o
 
 ***
 
-**P: ¿Qué es un PayNym?**
-R: Son códigos de pago (BIP47) que son excelentes para la privacidad. Actúan de manera muy similar a un canal de pago privado (similar a un canal Lightning) pero residen en la cadena de bloques. Imagina que compartes una dirección de forma pública y nadie puede buscar el saldo de ella desde la cadena de bloques.
+* **P: ¿Qué es un PayNym?**
+* R: Son códigos de pago (BIP47) que son excelentes para la privacidad. Actúan de manera muy similar a un canal de pago privado (similar a un canal Lightning) pero residen en la cadena de bloques. Imagina que compartes una dirección de forma pública y nadie puede buscar el saldo de ella desde la cadena de bloques.
 ***
 
-**P: ¿Qué es Ricochet? ¿mejora mi privacidad?**
-A: Ricochet no mejora tu privacidad. Los intercambios a veces pueden poner en la lista negra o "congelar" tus bitcoins cuando ven una mezcla de monedas en tu historial de transacciones. Ricochet tiene como objetivo resolver estos problemas al poner distancia entre tu y el intercambio agregando saltos a tu transacción. También hay un ricochet escalonado que deja una mejor huella dactilar y se ve mas realista en la cadena de bloques (lleva más tiempo que el Ricochet normal). Se recomienda usar Ricochet cuando envíes bitcoin a un intercambio.
+* **P: ¿Qué es Ricochet? ¿mejora mi privacidad?**
+* A: Ricochet no mejora tu privacidad. Los intercambios a veces pueden poner en la lista negra o "congelar" tus bitcoins cuando ven una mezcla de monedas en tu historial de transacciones. Ricochet tiene como objetivo resolver estos problemas al poner distancia entre tu y el intercambio agregando saltos a tu transacción. También hay un ricochet escalonado que deja una mejor huella dactilar y se ve mas realista en la cadena de bloques (lleva más tiempo que el Ricochet normal). Se recomienda usar Ricochet cuando envíes bitcoin a un intercambio.
 
 ***
 
-**P: ¿Cómo restauro mi cartera Samourai en Electrum?**
-R: Sigue los pasos a continuación:
+* **P: ¿Cómo restauro mi cartera Samourai en Electrum?**
+* R: Sigue los pasos a continuación:
 Descargue Electrum aquí y no use ninguna versión anterior a 3.3.4
 Abra Electrum y proporcione un nombre para su billetera Electrum
 Seleccionar billetera estándar
@@ -127,5 +127,5 @@ Proporcione una contraseña. Necesitará esta contraseña para abrir su billeter
 
 ***
 
-**P: ¿Se puede usar Samourai Wallet via Testnet?**
-R: Sí, Samourai Wallet se puede usar en la red de pruebas de Bitcoin, pero debe construir la cartera desde el Source. La aplicación que aparece en Google Play Store no dará esta opción.
+* **P: ¿Se puede usar Samourai Wallet via Testnet?**
+* R: Sí, Samourai Wallet se puede usar en la red de pruebas de Bitcoin, pero debe construir la cartera desde el Source. La aplicación que aparece en Google Play Store no dará esta opción.
