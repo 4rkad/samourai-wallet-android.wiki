@@ -163,51 +163,51 @@ El espacio de la aplicación en Android está totalmente separado de cualquier o
 ### 6. Whirlpool
 
 * **P: ¿Qué es Whirlpool?**
-* A: Whirlpool es la implementación de Samourai de Zero-Link coinjoin
+* R: Whirlpool es la implementación de Samourai de Zero-Link coinjoin
 
 ***
 
-P: ¿Qué es un coinjoin?
-R: Es una transacción en la que las personas contribuyen con entradas y salidas, ayuda a romper las herramientas de análisis de la cadena, le brinda privacidad y hace que el ecosistema de bitcoin sea más fungible
+* **P: ¿Qué es un coinjoin?**
+* R: Es una transacción en la que un grupo de personas contribuyen con entradas y salidas, ayudando a romper las herramientas de análisis de la cadena (Chain analysis). Esto aporta privacidad y hace que el ecosistema de bitcoin sea más fungible
 
 ***
 
-P: ¿Cuál es la diferencia en Whirlpool y Wasabi?
-A: respuesta articulada por LaurentMT
+* **P: ¿Cuál es la diferencia en Whirlpool y Wasabi?**
+* R: [Respuesta articulada por LaurentMT](https://twitter.com/LaurentMT/status/1187699623386898433)
 
 ***
 
-P: ¿Cómo funciona Whirlpool?
-R: Whirlpool funciona combinando su billetera móvil con la GUI de escritorio / cliente de línea de comandos (CLI) de Whirlpool. Hay efectivamente 4 fases del proceso de mezcla: depósito, Tx0, premezcla y postmezcla. El proceso comienza con la creación de un Tx0. Después del Tx0, todos los nuevos uxtos disponibles para mezclar pasan al estado Premezcla. Después de ser mezclado con otros 4 pares, se crea un nuevo utxo y se mueve al estado Post-Mix.
+* **P: ¿Cómo funciona Whirlpool?**
+* R: Whirlpool funciona combinando tu cartera móvil con la GUI de escritorio / cliente de línea de comandos (CLI) de Whirlpool. Hay 4 fases del proceso de mezcla: depósito, Tx0, premezcla y postmezcla. El proceso comienza con la creación de un Tx0. Después del Tx0, todos los nuevos utxos disponibles para mezclar pasan a la fase de Premezcla. Después de ser mezclado con otros 4 pares, se crea un nuevo utxo y se mueve a la fase de Post-Mix.
 
 ***
 
 P: ¿Qué es un Tx0?
-R: A Tx0 es el desglose inicial de su uxto inicial en pequeñas piezas iguales en función del tamaño del grupo al que se unió. Lo que no se puede mezclar se devuelve al área de depósito y se ve en la billetera móvil. Entonces, por ejemplo, si tiene un utxo de 0.1 BTC que desea mezclar en el grupo de 0.01. Tendrás 9 nuevos utxos que se pondrán en cola para mezclar. Más información aquí.
+R: A Tx0 es el desglose inicial de su utxo inicial en pequeñas piezas iguales basado en el tamaño del pool al que se unió. Lo que no se puede mezclar se devuelve al área de depósito y se ve en la cartera móvil. Entonces, por ejemplo, si tienes un utxo de 0.1 BTC que deseas mezclar en el grupo de 0.01. Tendrás 9 nuevos utxos que se pondrán en cola para mezclar. [Más información aquí.](https://github.com/PuraVlda/samourai-wallet-android/wiki/Whirlpool-Setup-and-Tx0-Architecture)
 
 ***
 
-P: ¿Cuál es la estructura de tarifas de Whirlpool?
-R: Usted paga una tarifa única del 5% del grupo. Además, cada nuevo utxo de premezcla creado requiere que pague la tarifa de minero * 0.01 pool = 0.0005 BTC + tarifas de minero * 0.05 pool = 0.0025 BTC + tarifas de minero * 0.5 pool = 0.025 BTC + tarifas de minero
-Para tarifas de minero, tome el ejemplo de 9 utxos premezclados recientemente creados. Pagaría la tarifa de mezcla de una sola vez 0.0005 + tarifas de minería (digamos 1 sat / b) x 9. Más información aquí
+* **P: ¿Cuál es la estructura de tarifas de Whirlpool?**
+* R: Pagas una tarifa única del 5% del pool al que te unes. Además, cada nuevo utxo de premezcla creado requiere que pagues la comisión de minería * 0.01 pool = 0.0005 BTC + tarifas de minero * 0.05 pool = 0.0025 BTC + comisión de minería * 0.5 pool = 0.025 BTC + comisión de minería
+   * Para la comisión de minería, toma el ejemplo de los 9 utxos premezclados recientemente creados. Pagarías la tarifa de mezcla de una sola vez 0.0005 + tarifas de minería (digamos 1 sat / b) x 9. [Más información aquí](https://github.com/PuraVlda/samourai-wallet-android/wiki/Whirlpool-Setup-and-Tx0-Architecture)
 
 ***
 
-P: ¿Tengo que pagar las tarifas por cada mezcla?
-A: no! Una vez que se mueve al estado Post-Mix, su utxo se considera un free-rider y se mezclará de forma gratuita para cada mezcla después de eso. Esto se debe a que los premezcladores pagan todas las tarifas del minero. De ahí el término free-rider.
+* **P: ¿Tengo que pagar las tarifas por cada mezcla?**
+* R: No! Una vez que se mueve al Post-Mix, tu utxo se considera un free-rider y se mezclará de forma gratuita e ilimitada después de eso. Esto se debe a que los pre-mezcladores pagan todas las comisiones de minería. De ahí el término free-rider.
 
 ***
 
-P: ¿Cuántas mezclas son suficientes?
-A: Esto es muy subjetivo. Pero 1 mezcla es todo lo que se necesita para romper el vínculo determinista de su historial anterior. Sin embargo, con cada combinación posterior después de usted, la privacidad aumenta significativamente. La guía general es apuntar al menos a 3, ¡pero puedes dejar que tus monedas se mezclen hasta que estés listo para gastar!
+* **P: ¿Cuántas mezclas son suficientes?**
+* R: Esto es muy subjetivo. Pero 1 mezcla es todo lo que se necesitas para romper el vínculo determinista de tu historial anterior. Sin embargo, con cada mezcla posterior , la privacidad aumenta significativamente. La guía general es apuntar al menos a 3, ¡pero puedes dejar que tus monedas se mezclen hasta que estés listo para gastar!
 
 ***
 
-P: ¿Cuál es la diferencia en una configuración de mezcla Whirlpool 3-2 y 4-1?
-R: Una mezcla 3-2 hace referencia a 3 Premix UTXO y 2 Freeride UTXO y una mezcla 4-1 hace referencia a 4 Premix UTXO y 1 Freeride UTXO.
-4-1 garantiza un camino anon set a la primera mezcla en cada grupo. 5-0 ya no se activará después de la mezcla inicial en un grupo.
-Una mezcla de 4-1 puede suceder si por alguna razón un freerider no fue accesible para registrarse.
-Lo bueno de Whirlpool es que podemos cambiar rápidamente la arquitectura: agrupaciones, denominaciones, solo dojo, composición de mezclas: 3-2, 4-1, 7-3, SCODE, en el lado del servidor con un simple archivo de configuración. No se requiere desarrollo. Esto nos permitirá adaptarnos rápidamente a las condiciones del mercado, mientras que la arquitectura tx0 nos protege de los ataques ddos. Deberías ver la cantidad de intentos que hacemos diariamente para ese tipo de cosas
+* **P: ¿Cuál es la diferencia en una configuración de mezcla Whirlpool 3-2 y 4-1?**
+* R: Una mezcla 3-2 hace referencia a 3 Premix UTXO y 2 Freeride UTXO y una mezcla 4-1 hace referencia a 4 Premix UTXO y 1 Freeride UTXO.
+   * 4-1 garantiza un camino anon set a la primera mezcla en cada grupo. 5-0 ya no se activará después de la mezcla inicial en un grupo.
+   * Una mezcla de 4-1 puede suceder si por alguna razón un freerider no fue accesible para registrarse.
+> Lo bueno de Whirlpool es que podemos cambiar rápidamente la arquitectura: agrupaciones, denominaciones, solo dojo, composición de mezclas: 3-2, 4-1, 7-3, SCODE, en el lado del servidor con un simple archivo de configuración. No se requiere desarrollo. Esto nos permitirá adaptarnos rápidamente a las condiciones del mercado, mientras que la arquitectura tx0 nos protege de los ataques ddos. Deberías ver la cantidad de intentos que hacemos diariamente para ese tipo de cosas
 
 ***
 
