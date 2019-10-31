@@ -49,3 +49,20 @@
 * R: Sí, los miembros de la comunidad están ayudando con esto mientras hablamos. A continuación se detalla lo que está disponible y se actualizará:
 Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-android/wiki)
 
+### 2. Dojo
+
+* P: ¿Cuáles son mis opciones para construir un Dojo?
+* R: Puede comprar un nodo Dojo preconstruido o usar el software de código abierto de Samourai para construirlo con varios hardware. Vea la página de Dojo para más información.
+
+***
+
+* P: Si Dojo no parece estar funcionando bien, ¿a dónde voy a revisar?
+* R: Dojo es prácticamente una pieza de software autosuficiente, si no está actuando correctamente, lo más probable es que los registros te lo indiquen. Para ejecutar estos registros debe abrir Comando, Terminal (Mac) o PowerShell (Windows) y Cambiar Directorios (cd) a donde está su script dojo.sh; es decir, Documentos> dojo_dir> docker> my-dojo. Una vez allí, puede ejecutar los siguientes comandos para abrir registros:
+registros de dojo.sh: muestra los registros de todos los contenedores
+dojo.sh registra bitcoind - muestra los registros de bitcoind
+dojo.sh logs db: muestra los registros de la base de datos MySQL
+dojo.sh logs tor - muestra los registros de tor
+dojo.sh logs api: muestra los registros de la API REST (nodejs)
+rastreador de registros de dojo.sh: muestra los registros del rastreador (nodejs)
+dojo.sh logs pushtx: muestra los registros de la API pushTx (nodejs)
+dojo.sh logs pushtx-orchest: muestra los registros del orquestador (nodejs)
