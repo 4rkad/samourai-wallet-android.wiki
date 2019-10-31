@@ -1,6 +1,6 @@
 ¡Bienvenido a la wiki de samourai-wallet-android!
 
-habrá una colaboración para aportar contenido en español sobre Samourai Wallet, sus herramientas y cualquier otra cosa que se considere importante para la comunidad. El objetivo aquí es tener una espacio único para cualquier pregunta que pueda surgir.
+Esta es una colaboración para aportar contenido en español sobre Samourai Wallet, sus herramientas y cualquier otra cosa que se considere importante para la comunidad. El objetivo aquí es tener una espacio único para cualquier pregunta que pueda surgir.
 
 Muchas gracias al equipo de Samourai Wallet por las herramientas proporcionadas a la comunidad para ayudar a que Bitcoin sea más fungible.
 
