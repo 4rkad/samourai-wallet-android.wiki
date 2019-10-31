@@ -113,17 +113,17 @@ El espacio de la aplicación en Android está totalmente separado de cualquier o
 ***
 
 * **P: ¿Cómo restauro mi cartera Samourai en Electrum?**
-* R: Sigue los pasos a continuación:
-Descargue Electrum aquí y no use ninguna versión anterior a 3.3.4
-Abra Electrum y proporcione un nombre para su billetera Electrum
-Seleccionar billetera estándar
-Seleccione 'Ya tengo una semilla'
-Haga clic en 'Opciones'
-Marque 'Extender esta semilla con palabras personalizadas' y 'Semilla BIP39' (Ignorar la advertencia BIP39)
-Ingrese su mnemónica de 12 palabras
-Ingrese su frase de contraseña BIP39 en la pantalla 'Extensión de semilla'
-Tipo de direcciones: 'nativo segwit (p2wpkh)'
-Proporcione una contraseña. Necesitará esta contraseña para abrir su billetera cuando use Electrum.
+* R: Sigue los siguientes pasos:
+   * Descarga Electrum [aquí](https://electrum.org/#download) y no uses ninguna versión anterior a 3.3.4 (verifica siempre las firmas)
+   * Abre Electrum y pon un nombre para tu cartera Electrum
+   * Selecciona billetera estándar
+   * Selecciona 'Ya tengo una semilla'
+   * Haz clic en 'Opciones'
+   * Marca 'Extender esta semilla con palabras personalizadas' y 'Semilla BIP39' (Ignora la advertencia BIP39)
+   * Escribe tu semilla de 12 palabras                      
+   * Escribe tu passphrase BIP39 en la pantalla 'Extensión de semilla'
+   * Tipo de direcciones: 'segwit nativo (p2wpkh)'
+   * Proporciona una contraseña. Necesitarás esta contraseña para abrir tu cartera cuando uses Electrum.
 
 ***
 
