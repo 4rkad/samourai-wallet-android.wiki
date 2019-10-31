@@ -1,4 +1,4 @@
-**### Table of Contents**
+### Table of Contents
 * General
 * Dojo
 * Mobile Wallet
