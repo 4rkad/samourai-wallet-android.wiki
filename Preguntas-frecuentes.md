@@ -189,7 +189,7 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 
 * **P: ¿Cuál es la estructura de tarifas de Whirlpool?**
 * R: Pagas una tarifa única del 5% del pool al que te unes. Además, cada nuevo utxo de premezcla creado requiere que pagues la comisión de minería * 0.01 pool = 0.0005 BTC + tarifas de minero * 0.05 pool = 0.0025 BTC + comisión de minería * 0.5 pool = 0.025 BTC + comisión de minería
-   * Para la comisión de minería, toma el ejemplo de los 9 utxos premezclados recientemente creados. Pagarías la tarifa de mezcla de una sola vez 0.0005 + tarifas de minería (digamos 1 sat / b) x 9. [Más información aquí](https://github.com/PuraVlda/samourai-wallet-android/wiki/Whirlpool-Setup-and-Tx0-Architecture)
+   * Para la comisión de minería, toma el ejemplo de los 9 utxos premezclados recientemente creados. Pagarías la tarifa de mezcla de una sola vez 0.0005 + tarifas de minería (digamos 1 sat / b) x 9. [Más información aquí](https://support.samourai.io/article/81-understanding-pools-and-pool-fees)
 
 ***
 
