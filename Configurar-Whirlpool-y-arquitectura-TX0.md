@@ -16,34 +16,48 @@ Consulta el [Whirlpool Github](https://github.com/Samourai-Wallet/Whirlpool) de 
 2. Descarga la última versión de CLI y colóquela en la carpeta designada desde la que desea ejecutar el programa.
 
 3.Asegúrate de tener Java 8 (JDK) descargado e instalado en tu dispositivo ([click aquí](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html))
-Verifique abriendo la Terminal / Línea de Comando y escriba "java --version"
-Abra Terminal y cd (Cambiar directorio) en el lugar donde coloca el archivo CLI (.jar)
-Ejecute java -jar <name_of_current_whirlpool_client_file> .jar --init para inicializar la CLI y la billetera. Aquí se le pedirá que cargue su blob de texto de Whirlpool Payload desde su Samourai Mobile Wallet.
-Una vez que se ejecute --init, se le pedirá que reinicie la CLI.
-Con la CLI hay varios comandos que puede proporcionar, que le indicarán a Whirlpool qué hacer, algunos ejemplos a continuación:
-java -jar <name_of_current_whirlpool_client_clile_file> .jar --server = mainnet --tor --auto-mix --authenticate --debug --debug-client --mixs-target = 0
-Más comandos:
---init (inicializar la billetera)
+   * Verifica abriendo la Terminal / Línea de Comando y escribe "java --version"
+
+4 Abre la Terminal y cd (Cambiar directorio) en el lugar donde colocas el archivo CLI (.jar)
+
+5. Ejecuta java -jar <name_of_current_whirlpool_client_file> .jar --init para iniciar la CLI y la cartera. Aquí se te pedirá que cargues el código de enlace de Whirlpool desde tu cartera Samourai.
+
+6. Una vez que se ejecute --init, se te pedirá que reinicies la CLI.
+
+7. Con la CLI hay varios comandos que puedes proporcionar, que indicarán a Whirlpool qué hacer. Algunos ejemplos a continuación:
+   * java -jar <name_of_current_whirlpool_client_clile_file> .jar --server = mainnet --tor --auto-mix --authenticate --debug --debug-client --mixs-target = 0
+   * Más comandos:
+--init (Iniciar la cartera)
 --listen (conectar la GUI de forma remota)
 --clients = 3 (número de clientes en ejecución, es decir, varios pools)
 --client-delay = 5 (retraso entre mezclas)
 --pool = 0.5btc, 0.05btc, 0.01btc (prioridad de los pools para mezclar)
---auto-tx0 = 0.05btc (CLI auto Tx0 cualquier UTXO disponible que ingrese a su billetera de Depósito)
---proxy = (calcetines | http): // host: puerto
+--auto-tx0 = 0.05btc (CLI auto Tx0 cualquier UTXO disponible que ingrese a tu depósito de cartera)
+--proxy = (socks|http): // host:port
 --scode = (código especial proporcionado por Samourai, es decir, descuentos)
---tx0-max-salidas = (salida máxima para una transacción Tx0)
+--tx0-max-outputs = (max outputs para una transacción Tx0)
 Terminar CLI - "killall java"
-Información de CLI
 
-2. Configuración y ejecución de la GUI de Whirlpool
-Ir a los lanzamientos de Whirlpool
-Descargue la última versión de la GUI de Whirlpool e instálela en su dispositivo
-Asegúrese de tener Java 8 (JDK) descargado e instalado en su dispositivo (acceda aquí
-Verifique abriendo la Terminal / Línea de Comando y escriba "java --version"
-Ejecute el programa y siga las indicaciones
-Información de la GUI
+[Información del CLI](https://github.com/Samourai-Wallet/whirlpool-client-cli)
 
-3. Tx0 y el proceso
+***
+
+### 2. Configuración y ejecución de la GUI de Whirlpool
+
+1. Ir a [Whirlpool Releases](https://github.com/Samourai-Wallet/whirlpool-gui/releases)
+
+2. Descarga la última versión de la GUI de Whirlpool e instálala en tu dispositivo.
+
+3.Asegúrate de tener Java 8 (JDK) descargado e instalado en tu dispositivo ([click aquí](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html))
+   * Verifica abriendo la Terminal / Línea de Comando y escriba "java --version"
+
+4. Ejecuta el programa y sigue las instrucciones.
+
+[Información de la GUI](https://github.com/Samourai-Wallet/whirlpool-gui)
+
+***
+
+### **3. Tx0 y el proceso**
 Fusionar UTXO antes de Tx0: consulte la explicación de Fusión en la página de mejores prácticas.
 
 Premezcla UTXO's, Tasas, Cambio y OP_Return
