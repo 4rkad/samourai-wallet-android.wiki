@@ -36,7 +36,7 @@ Consulta el [Whirlpool Github](https://github.com/Samourai-Wallet/Whirlpool) de 
       * --proxy = (socks|http): // host:port
       * --scode = (código especial proporcionado por Samourai, es decir, descuentos)
       * --tx0-max-outputs = (max outputs para una transacción Tx0)
-Terminar CLI - "killall java"
+   * Terminar CLI - "killall java"
 
 [Información del CLI](https://github.com/Samourai-Wallet/whirlpool-client-cli)
 
