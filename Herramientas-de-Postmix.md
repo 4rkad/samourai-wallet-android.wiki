@@ -27,6 +27,7 @@ Stonewall es un Mini Coinjoin que oculta el monto pagado.
 * Trata de hacer que cada gasto Post-Mix active al menos Stonewall.
 
 [Sitio web](https://samouraiwallet.com/stonewall)
+
 [Configuración de transacción de Stonewall](https://gist.github.com/SamouraiDev/4ced85a29996dd56781e2bf319b93aaf)
 
 ***
@@ -44,7 +45,7 @@ Un Stonewallx2 crea una mini Coinjoin utilizando el conjunto UTXO de un amigo.
 [Video ejemplo](https://www.youtube.com/watch?v=F-b9wWw_kQs)
 ***
 
-4. Stowaway
+### 4. Stowaway
 
 Un Stowaway crea un PayJoin usando el conjunto UTXO de un amigo.
 
