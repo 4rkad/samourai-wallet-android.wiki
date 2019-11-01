@@ -36,7 +36,7 @@ Consulta el [Whirlpool Github](https://github.com/Samourai-Wallet/Whirlpool) de 
       * --proxy = (socks|http): // host:port
       * --scode = (código especial proporcionado por Samourai, es decir, descuentos)
       * --tx0-max-outputs = (max outputs para una transacción Tx0)
-   * Terminar CLI - "killall java"
+   * Cerrar CLI - "killall java"
 
 [Información del CLI](https://github.com/Samourai-Wallet/whirlpool-client-cli)
 
@@ -58,7 +58,7 @@ Consulta el [Whirlpool Github](https://github.com/Samourai-Wallet/Whirlpool) de 
 ***
 
 ### **3. Tx0 y el proceso**
-Fusionar UTXO antes de Tx0: consulte la explicación de Fusión en la página de mejores prácticas.
+EN que caso de que consolides UTXOs antes de Tx0: consulta la explicación de consolidación en la página de mejores prácticas.
 
 Premezcla UTXO's, Tasas, Cambio y OP_Return
 
