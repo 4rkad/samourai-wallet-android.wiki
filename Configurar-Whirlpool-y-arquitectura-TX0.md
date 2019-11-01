@@ -80,4 +80,4 @@ Consulta el [Whirlpool Github](https://github.com/Samourai-Wallet/Whirlpool) de 
 * Java requerido en tu PC: [https://m.wikihow.com/Check-Your-Java-Version-in-the-Windows-Command-Line](https://m.wikihow.com/Check-Your-Java-Version-in-the-Windows-Command-Line)
 * **Más del equipo de Samourai**: [https://m.wikihow.com/Check-Your-Java-Version-in-the-Windows-Command-Line](https://support.samourai.io/article/81-understanding-pools-and-pool-fees)
 * **Descripción general de Whirlpool por @ 6102bitcoin** - [Descripción general](https://github.com/6102bitcoin/FAQ/blob/master/whirlpool.md)
-* **Cómo usar Whirlpool traducido al español **[aquí](https://medium.com/@Multicripto/c%C3%B3mo-hacer-coinjoin-en-whirlpool-con-samourai-wallet-bc5b599f87b8) por @Multicripto
+* **Cómo usar Whirlpool traducido al español** [aquí](https://medium.com/@Multicripto/c%C3%B3mo-hacer-coinjoin-en-whirlpool-con-samourai-wallet-bc5b599f87b8) por @Multicripto
