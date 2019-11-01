@@ -40,10 +40,10 @@ Cuando se trata de privacidad en la cadena de bloques de Bitcoin, todavía queda
    * Cuando gastes, asegúrate de usar las herramientas de gasto Post-Mix o selecciona UTXOs específicos para gastar.
    * Si puedes gastar un UTXO completo y no dejar cambio, te ayudará con la Privacidad. Incluso si tus comisiones por minería necesitan subir un poco para lograr esto, vale la pena el gasto.
 
-* Fusionar UTXOs: la fusión de UTXOs puede degradar drásticamente tu privacidad en la cadena de bloques. Si no estás prestando mucha atención dónde comenzó cada UTXO y a qué estaba asociado, podrías potencialmente vincular los UTXOs que no estaban asociados con su identidad a los que sí lo estaban.
+* Consolidar UTXOs: la unión de UTXOs puede degradar drásticamente tu privacidad en la cadena de bloques. Si no estás prestando mucha atención dónde comenzó cada UTXO y a qué estaba asociado, podrías potencialmente vincular los UTXOs que no están asociados con tu identidad a los que sí lo están.
 
-   * Carteras separadas: Mantén una cartera separada para monedas KYC (conozca a su cliente) y monedas que no sean KYC
-   * Etiquetar UTXOs - etiqueta UTXOs para gestionar posibles problemas de fusión en el futuro.
+   * Carteras separadas: Puedes disponer de 2 carteras, una para monedas KYC (conozca a su cliente) y otra para monedas sin KYC.
+   * Etiquetar UTXOs - etiqueta UTXOs para gestionar posibles problemas de consolidación en el futuro.
 
 * Etiquetado de UTXOs: asegúrate de etiquetar transacciones. Esto te ayudará a administrar los UTXOs.
 
@@ -59,22 +59,22 @@ Cuando se trata de privacidad en la cadena de bloques de Bitcoin, todavía queda
     * Intercambios que no son KYC: una de las mejores opciones junto al efectivo para comprar Bitcoin. Se recomienda mezclar después de la compra.
       * Bisq
       * hodlhodl
-    * Herramienta Ricochet: herramienta de Samourai para dar saltos adicionales a través de Samourai desde su cartera y el intercambio.
-      * Información de Ricochet
+    * Herramienta Ricochet: herramienta de Samourai para dar saltos adicionales a través de Samourai desde tu cartera y el intercambio.
+      * [Más info sobre Ricochet](https://samouraiwallet.com/ricochet)
 
-Dónde comprar solo desde bitcoin
+[Dónde comprar - (Bitcoin-only)](https://bitcoin-only.com/#get-bitcoin)
 
 ***
 
 ### 5. Enviar y recibir Bitcoin
 
 * PayNyms: ID pública para pagos privados.
-   * Información de PayNym
-   * PayNym.is
+   * [Información acerca de PayNym](https://samouraiwallet.com/paynym)
+   * [PayNym.is](PayNym.is)
 
 ***
 
 ### 6. Otras guías
 
-* hodl-Privacy by @ 6102bitcoin
+* [Privacidad-Hodl por 6102bitcoin](https://github.com/6102bitcoin/FAQ/blob/master/hodl-privacy.md)
 
