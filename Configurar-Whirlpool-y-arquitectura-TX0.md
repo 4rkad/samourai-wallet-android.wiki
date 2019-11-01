@@ -62,7 +62,7 @@ Consulta el [Whirlpool Github](https://github.com/Samourai-Wallet/Whirlpool) de 
 
 * Premix UTXO's, Tasas, Cambio y OP_Return
 
-      * Premix UTXO: los UTXO de igual tamaño ingresarán al premix según el tamaño del pool.
+     * Premix UTXO: los UTXO de igual tamaño ingresarán al premix según el tamaño del pool.
       * Tarifas: hay tarifas de Samourai y comisiones de minería
       * Tarifa de Samourai: 5% del tamaño del pool, el cual se paga solo una vez con posibilidad de mezclar ilimitadamente (los tamaños de los pools son .01, .05 y .5)
       * Comisiones de minería: hay una comisión a los mineros para componer la Transacción Tx0 inicial y también habrá una pequeña comisión de minería adjunta a cada UTXO del premix. Para que comience una mezcla, hay 3 premixers (hasta 4) y 2 postmixers (hasta 1). Los premixers pagarán la comisión de minería para la mezcla y los postmixers se consideran "freeriders".
@@ -73,11 +73,11 @@ Consulta el [Whirlpool Github](https://github.com/Samourai-Wallet/Whirlpool) de 
 
 ### 4. Otros enlaces de Whirlpool
 
-Lea el TLDR en Github - [https://github.com/Samourai-Wallet/Whirlpool](https://github.com/Samourai-Wallet/Whirlpool)
+* Lea el TLDR en Github - [https://github.com/Samourai-Wallet/Whirlpool](https://github.com/Samourai-Wallet/Whirlpool)
 * Guías para usar Whirlpool Desktop - [https://support.samourai.io/section/38-whirlpool](https://support.samourai.io/section/38-whirlpool)
 * Lista de reproducción de video: [https://www.youtube.com/watch?)v=0FiIGhi3_R0&list=PLIBmWVGQhizIWHyDkY-AzYc-Rn_3zGRct](https://www.youtube.com/watch?)v=0FiIGhi3_R0&list=PLIBmWVGQhizIWHyDkY-AzYc-Rn_3zGRct)
 * Últimos binarios de la GUI (todas las plataformas): [https://github.com/Samourai-Wallet/whirlpool-gui/releases/latest](https://github.com/Samourai-Wallet/whirlpool-gui/releases/latest)
 * Java requerido en tu PC: [https://m.wikihow.com/Check-Your-Java-Version-in-the-Windows-Command-Line](https://m.wikihow.com/Check-Your-Java-Version-in-the-Windows-Command-Line)
-* Más del equipo de Samourai: [https://m.wikihow.com/Check-Your-Java-Version-in-the-Windows-Command-Line](https://support.samourai.io/article/81-understanding-pools-and-pool-fees)
-* Descripción general de Whirlpool por @ 6102bitcoin - [Descripción general](https://github.com/6102bitcoin/FAQ/blob/master/whirlpool.md)
-* Cómo usar Whirlpool traducido al español[aquí](https://medium.com/@Multicripto/c%C3%B3mo-hacer-coinjoin-en-whirlpool-con-samourai-wallet-bc5b599f87b8) por @Multicripto
+* **Más del equipo de Samourai**: [https://m.wikihow.com/Check-Your-Java-Version-in-the-Windows-Command-Line](https://support.samourai.io/article/81-understanding-pools-and-pool-fees)
+* **Descripción general de Whirlpool por @ 6102bitcoin** - [Descripción general](https://github.com/6102bitcoin/FAQ/blob/master/whirlpool.md)
+* **Cómo usar Whirlpool traducido al español**[aquí](https://medium.com/@Multicripto/c%C3%B3mo-hacer-coinjoin-en-whirlpool-con-samourai-wallet-bc5b599f87b8) por @Multicripto
