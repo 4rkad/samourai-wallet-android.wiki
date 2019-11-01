@@ -57,8 +57,8 @@ Cuando se trata de privacidad en la cadena de bloques de Bitcoin, todavía queda
 
     * Intercambios KYC: es lo peor para tu privacidad y la mezcla es imprescindible después de la compra.
     * Intercambios que no son KYC: una de las mejores opciones junto al efectivo para comprar Bitcoin. Se recomienda mezclar después de la compra.
-      * Bisq
-      * hodlhodl
+      * [Bisq](https://bisq.network/)
+      * [Hodlhodl](https://www.hodlhodl.com/)
     * Herramienta Ricochet: herramienta de Samourai para dar saltos adicionales a través de Samourai desde tu cartera y el intercambio.
       * [Más info sobre Ricochet](https://samouraiwallet.com/ricochet)
 
