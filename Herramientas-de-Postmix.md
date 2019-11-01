@@ -17,7 +17,7 @@ Samourai Wallet dispone del conjunto de herramientas más completo de gasto de P
 
 * La degradación del anon-set importa
 * Ten cuidado con el timing / comisión al enviar a tu almacenamiento en frío.
-* El remix es esencial pero el diseño no la alienta excepto dentro de Whirlpool
+* El remix es esencial pero el diseño no lo incentiva excepto dentro de Whirlpool
 
 ***
 
