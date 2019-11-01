@@ -27,15 +27,15 @@ Consulta el [Whirlpool Github](https://github.com/Samourai-Wallet/Whirlpool) de 
 7. Con la CLI hay varios comandos que puedes proporcionar, que indicarán a Whirlpool qué hacer. Algunos ejemplos a continuación:
    * java -jar <name_of_current_whirlpool_client_clile_file> .jar --server = mainnet --tor --auto-mix --authenticate --debug --debug-client --mixs-target = 0
    * Más comandos:
---init (Iniciar la cartera)
---listen (conectar la GUI de forma remota)
---clients = 3 (número de clientes en ejecución, es decir, varios pools)
---client-delay = 5 (retraso entre mezclas)
---pool = 0.5btc, 0.05btc, 0.01btc (prioridad de los pools para mezclar)
---auto-tx0 = 0.05btc (CLI auto Tx0 cualquier UTXO disponible que ingrese a tu depósito de cartera)
---proxy = (socks|http): // host:port
---scode = (código especial proporcionado por Samourai, es decir, descuentos)
---tx0-max-outputs = (max outputs para una transacción Tx0)
+      * --init (Iniciar la cartera)
+      * --listen (conectar la GUI de forma remota)
+      * --clients = 3 (número de clientes en ejecución, es decir, varios pools)
+      * --client-delay = 5 (retraso entre mezclas)
+      * --pool = 0.5btc, 0.05btc, 0.01btc (prioridad de los pools para mezclar)
+      * --auto-tx0 = 0.05btc (CLI auto Tx0 cualquier UTXO disponible que ingrese a tu depósito de cartera)
+      * --proxy = (socks|http): // host:port
+      * --scode = (código especial proporcionado por Samourai, es decir, descuentos)
+      * --tx0-max-outputs = (max outputs para una transacción Tx0)
 Terminar CLI - "killall java"
 
 [Información del CLI](https://github.com/Samourai-Wallet/whirlpool-client-cli)
