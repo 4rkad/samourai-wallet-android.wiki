@@ -6,6 +6,7 @@
 * [**5. Sentinel**](https://github.com/4rkad/samourai-wallet-android/wiki/Preguntas-frecuentes/_edit#5-sentinel)
 * [**6. Whirlpool**](https://github.com/4rkad/samourai-wallet-android/wiki/Preguntas-frecuentes/_edit#6-whirlpool)
 
+
 ### 1. General
 
 * **P: ¿Es Samourai wallet de código abierto?**
