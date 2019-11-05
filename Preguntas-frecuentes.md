@@ -141,7 +141,7 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 
 * **P: ¿Cómo puedo generar múltiples direcciones de recepción?**
 * R: En el ecosistema Samourai hay 3 formas de generar múltiples direcciones:
-  **Via Samourai Wallet**
+  * **Via Samourai Wallet**
     * Puedes usar la calculadora de direcciones en Samourai Wallet en Configuración-> solución de problemas.
       * Selecciona el tipo de dirección que deseas.
       * Cambie el índice # para generar múltiples direcciones diferentes
@@ -151,7 +151,7 @@ Presione el botón Más en la pantalla principal y luego haga clic en recibir
 Entra y regresa dos veces (esto engaña a la billetera al pensar que se usa la dirección)
 Después de la tercera vez, generará una nueva dirección cada vez que presione recibir nuevamente
 Esta opción no mostrará las direcciones que hayan recibido previamente un depósito.
-  **Via Sentinel**
+  * **Via Sentinel**
 Puede crear direcciones manualmente a través de la función de recepción
 Asegúrese de configurar Sentinel con sus claves PUB
 Presiona el botón más en la pantalla principal y luego elige depositar
