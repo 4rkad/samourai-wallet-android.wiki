@@ -144,18 +144,18 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
   * **Via Samourai Wallet**
     * Puedes usar la calculadora de direcciones en Samourai Wallet en Configuración-> solución de problemas.
       * Selecciona el tipo de dirección que deseas.
-      * Cambie el índice # para generar múltiples direcciones diferentes
-      *¡Asegúrate de no reutilizar una dirección!
+      * Cambia el índice # para generar múltiples direcciones diferentes
+      *¡Asegúrate de no reutilizar direcciones!
     * Puedes crear direcciones manualmente a través de la función de recibir.
-      * Presione el botón "+" en la pantalla principal y luego haga clic en recibir
-      * Entra y regresa dos veces (esto engaña a la cartera al pensar que se usa la dirección)
-      * Después de la tercera vez, generará una nueva dirección cada vez que presione recibir nuevamente
-      * Esta opción no mostrará las direcciones que hayan recibido previamente un depósito.
+      * Presione el botón "+" en la pantalla principal y luego haz clic en recibir
+      * Entra y regresa dos veces (esto engaña a la cartera al pensar que has usado la dirección)
+      * Después de la tercera vez, generará una nueva dirección cada vez que presiones recibir.
+      * Esta opción no mostrará las direcciones que hayan recibido previamente fondos.
   * **Via Sentinel**
     * Puedes crear direcciones manualmente a través de la función de recibir
-      * Asegúrese de configurar Sentinel con sus PUB Keys
-      * Presiona el botón "+" en la pantalla principal y luego elige depositar
-      * Entra y regresa dos veces (esto engaña a la cartera al pensar que se usa la dirección)
+      * Asegúrate de configurar Sentinel importando tus PUB Keys
+      * Presiona el botón "+" en la pantalla principal y elige depositar
+      * Entra y regresa dos veces (esto engaña a la cartera al pensar que has usado la dirección)
       * Después de la tercera vez, generará una nueva dirección cada vez
       * Esto se puede usar solo para la cartera Samourai.
 
