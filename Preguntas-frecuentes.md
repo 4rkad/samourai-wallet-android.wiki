@@ -1,5 +1,5 @@
 ## Tabla de Contenidos
-* [General](General)
+* [General](1. General)
 * Dojo
 * cartera móvil
 * Herramientas de Post-Mix
