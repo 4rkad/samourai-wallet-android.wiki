@@ -49,6 +49,8 @@
 * R: Sí, los miembros de la comunidad están ayudando con esto mientras hablamos. A continuación se detalla lo que está disponible (se irá actualizando):
 Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-android/wiki)
 
+***
+
 ### 2. Dojo
 
 * **P: ¿Cuáles son las opciones para montar un Dojo?**
