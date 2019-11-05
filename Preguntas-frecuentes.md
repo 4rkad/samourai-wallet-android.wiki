@@ -1,5 +1,5 @@
 ## Tabla de Contenidos
-* [General](#General)
+* [General](https://github.com/4rkad/samourai-wallet-android/wiki/Preguntas-frecuentes#2-dojo)
 * Dojo
 * cartera móvil
 * Herramientas de Post-Mix
