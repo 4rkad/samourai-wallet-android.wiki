@@ -72,6 +72,11 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 
 ***
 
+* **P: ¿Cómo verifico los errores en los registros de Dojo?**
+* R: Al usar uno de los comandos de la pregunta anterior, puedes agregar lo siguiente al final -d error -n 500, es decir ./dojo.sh logs tracker -d error -n 500
+
+***
+
 ### 3. Cartera móvil
 
 * **P: ¿Cuáles son las funciones de Samourai Wallet?**
@@ -131,6 +136,28 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 
 * **P: ¿Se puede usar Samourai Wallet via Testnet?**
 * R: Sí, Samourai Wallet se puede usar en la red de pruebas de Bitcoin, pero debe construir la cartera desde el Source. La aplicación que aparece en Google Play Store no dará esta opción.
+
+***
+
+* **P: ¿Cómo puedo generar múltiples direcciones de recepción?**
+* R: En el ecosistema Samourai hay 3 formas de generar múltiples direcciones:
+  **Via Samourai Wallet**
+    * Puedes usar la calculadora de direcciones en Samourai Wallet en Configuración-> solución de problemas.
+      * Selecciona el tipo de dirección que deseas.
+      * Cambie el índice # para generar múltiples direcciones diferentes
+      *¡Asegúrese de no reutilizar una dirección!
+Puede crear direcciones manualmente a través de la función de recepción.
+Presione el botón Más en la pantalla principal y luego haga clic en recibir
+Entra y regresa dos veces (esto engaña a la billetera al pensar que se usa la dirección)
+Después de la tercera vez, generará una nueva dirección cada vez que presione recibir nuevamente
+Esta opción no mostrará las direcciones que hayan recibido previamente un depósito.
+  **Via Sentinel**
+Puede crear direcciones manualmente a través de la función de recepción
+Asegúrese de configurar Sentinel con sus claves PUB
+Presiona el botón más en la pantalla principal y luego elige depositar
+Entra y regresa dos veces (esto engaña a la billetera al pensar que se usa la dirección)
+Después de la tercera vez, generará una nueva dirección cada vez
+Esto se puede usar para más que solo la billetera Samourai
 
 ***
 
