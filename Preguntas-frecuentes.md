@@ -247,7 +247,8 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
     * [Instrucciones de Debian / Ubuntu](https://2019.www.torproject.org/docs/debian.html.en)
     * [Instrucciones de Windows](https://www.torproject.org/download/tor/)
       * Descarga Expert Bundle para Windows y sigue la guía de instalación
-      * Instala Tor como un servicio de Windows, simplemente ejecuta el comando: C: \ Tor \ tor.exe --service install
+      * Instala Tor como un servicio de Windows, simplemente ejecuta el comando: 
+C: \ Tor \ tor.exe --service install
 
 ***
 
@@ -293,7 +294,7 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 ***
 
 
-**P: ¿Las instrucciones de Whirlpool están traducidas a otros idiomas?**
+* **P: ¿Las instrucciones de Whirlpool están traducidas a otros idiomas?**
 R: Sí, los miembros de la comunidad están ayudando con esto mientras hablamos. A continuación se detalla lo que está disponible (se irá actualizando):
 Cómo usar Whirlpool en español [aquí](https://medium.com/@Multicripto/c%C3%B3mo-hacer-coinjoin-en-whirlpool-con-samourai-wallet-bc5b599f87b8) 
  
