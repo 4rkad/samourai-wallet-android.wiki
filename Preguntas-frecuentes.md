@@ -139,25 +139,25 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 
 ***
 
-* **P: ¿Cómo puedo generar múltiples direcciones de recepción?**
+* **P: ¿Cómo puedo generar múltiples direcciones para recibir fondos?**
 * R: En el ecosistema Samourai hay 3 formas de generar múltiples direcciones:
   * **Via Samourai Wallet**
     * Puedes usar la calculadora de direcciones en Samourai Wallet en Configuración-> solución de problemas.
       * Selecciona el tipo de dirección que deseas.
       * Cambie el índice # para generar múltiples direcciones diferentes
-      *¡Asegúrese de no reutilizar una dirección!
-    * Puede crear direcciones manualmente a través de la función de recepción.
-      * Presione el botón Más en la pantalla principal y luego haga clic en recibir
-      * Entra y regresa dos veces (esto engaña a la billetera al pensar que se usa la dirección)
+      *¡Asegúrate de no reutilizar una dirección!
+    * Puedes crear direcciones manualmente a través de la función de recibir.
+      * Presione el botón "+" en la pantalla principal y luego haga clic en recibir
+      * Entra y regresa dos veces (esto engaña a la cartera al pensar que se usa la dirección)
       * Después de la tercera vez, generará una nueva dirección cada vez que presione recibir nuevamente
       * Esta opción no mostrará las direcciones que hayan recibido previamente un depósito.
   * **Via Sentinel**
-    * Puede crear direcciones manualmente a través de la función de recepción
-      * Asegúrese de configurar Sentinel con sus claves PUB
-      * Presiona el botón más en la pantalla principal y luego elige depositar
-      * Entra y regresa dos veces (esto engaña a la billetera al pensar que se usa la dirección)
+    * Puedes crear direcciones manualmente a través de la función de recibir
+      * Asegúrese de configurar Sentinel con sus PUB Keys
+      * Presiona el botón "+" en la pantalla principal y luego elige depositar
+      * Entra y regresa dos veces (esto engaña a la cartera al pensar que se usa la dirección)
       * Después de la tercera vez, generará una nueva dirección cada vez
-      * Esto se puede usar para más que solo la billetera Samourai
+      * Esto se puede usar solo para la cartera Samourai.
 
 ***
 
@@ -248,7 +248,7 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
     * [Instrucciones de Windows](https://www.torproject.org/download/tor/)
       * Descarga Expert Bundle para Windows y sigue la guía de instalación
       * Instala Tor como un servicio de Windows, simplemente ejecuta el comando: 
-> C: \ Tor \ tor.exe --service install
+> C:\Tor\tor.exe --service install
 
 ***
 
