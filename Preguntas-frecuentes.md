@@ -28,7 +28,7 @@
 
 ***
 
-* **P: ¿Dónde puedo encontrar merchandising de Samourai wallet?**
+* **P: ¿Dónde puedo encontrar `merchandising` de Samourai wallet?**
 * R: Por ahora hay dos sitios;
     * [Lightning Hood](https://lightninghood.com/shop/): Camisetas, gorras y otros accesorios.
     * [Edición Samourai Nodl](https://shop.nodl.it/en/home/38-nodl-samourai-edition.html): Hardware con Nodo completo y Dojo
