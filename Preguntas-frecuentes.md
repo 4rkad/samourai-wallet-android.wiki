@@ -243,11 +243,11 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 
 * **P: ¿Cómo configuro la GUI de Whirlpool para que funcione en Tor todo el tiempo?**
 * R: Si ejecutas Dojo, Tor es predeterminado y estaría ejecutándose. Si no estás ejecutando Dojo, la mejor manera es asegurarte de que Tor se está ejecutando como un Servicio en tu sistema operativo.
-[Instrucciones de OS X](https://2019.www.torproject.org/docs/tor-doc-osx.html.en)
-[Instrucciones de Debian / Ubuntu](https://2019.www.torproject.org/docs/debian.html.en)
-[Instrucciones de Windows](https://www.torproject.org/download/tor/)
-   * Descarga Expert Bundle para Windows y sigue la guía de instalación
-   * Instala Tor como un servicio de Windows, simplemente ejecuta el comando: C: \ Tor \ tor.exe --service install
+    * [Instrucciones de OS X](https://2019.www.torproject.org/docs/tor-doc-osx.html.en)
+    * [Instrucciones de Debian / Ubuntu](https://2019.www.torproject.org/docs/debian.html.en)
+    * [Instrucciones de Windows](https://www.torproject.org/download/tor/)
+      * Descarga Expert Bundle para Windows y sigue la guía de instalación
+      * Instala Tor como un servicio de Windows, simplemente ejecuta el comando: C: \ Tor \ tor.exe --service install
 
 ***
 
@@ -286,6 +286,12 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
    * Una vez que cierres el CLI o el GUI, deberás introducir la contraseña (passphrase) una vez que lo arranques de nuevo.
 
 ***
+
+* **P: ¿Cómo puedo verificar mi Anon Set dentro de Whirlpool Mixes?**
+* R: Las mezclas Whirlpool están acompañadas de valores anon verificables y reproducibles. Puede descargar la herramienta para verificar [aquí](https://github.com/Samourai-Wallet/whirlpool_stats).
+
+***
+
 
 **P: ¿Las instrucciones de Whirlpool están traducidas a otros idiomas?**
 R: Sí, los miembros de la comunidad están ayudando con esto mientras hablamos. A continuación se detalla lo que está disponible (se irá actualizando):
