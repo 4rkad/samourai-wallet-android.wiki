@@ -1,10 +1,10 @@
 ## Tabla de Contenidos
-* [General](https://github.com/4rkad/samourai-wallet-android/wiki/Preguntas-frecuentes#2-dojo)
-* Dojo
-* cartera móvil
-* Herramientas de Post-Mix
-* Sentinel
-* Whirlpool
+* [**1. General**](https://github.com/4rkad/samourai-wallet-android/wiki/Preguntas-frecuentes/_edit#1-general)
+* [**2. Dojo**](https://github.com/4rkad/samourai-wallet-android/wiki/Preguntas-frecuentes/_edit#2-dojo)
+* [**3. Cartera móvil**](https://github.com/4rkad/samourai-wallet-android/wiki/Preguntas-frecuentes/_edit#3-cartera-m%C3%B3vil)
+* [**4. Herramientas de Post-Mix**](https://github.com/4rkad/samourai-wallet-android/wiki/Preguntas-frecuentes/_edit#4-herramientas-post-mix)
+* [**5. Sentinel**](https://github.com/4rkad/samourai-wallet-android/wiki/Preguntas-frecuentes/_edit#5-sentinel)
+* [**6. Whirlpool**](https://github.com/4rkad/samourai-wallet-android/wiki/Preguntas-frecuentes/_edit#6-whirlpool)
 
 ### 1. General
 
