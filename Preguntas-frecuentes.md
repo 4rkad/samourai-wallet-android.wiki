@@ -28,7 +28,7 @@
 
 ***
 
-* **P: ¿Dónde puedo encontrar `merchandising` de Samourai wallet?**
+* **P: ¿Dónde puedo encontrar merchandising de Samourai wallet?**
 * R: Por ahora hay dos sitios;
     * [Lightning Hood](https://lightninghood.com/shop/): Camisetas, gorras y otros accesorios.
     * [Edición Samourai Nodl](https://shop.nodl.it/en/home/38-nodl-samourai-edition.html): Hardware con Nodo completo y Dojo
@@ -59,9 +59,9 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 ***
 
 * **P: Si Dojo no funciona correctamente, ¿dónde puedo revisar?**
-* R: Dojo es una pieza de software autosuficiente, si no está funcionando correctamente, lo más probable es que los registros te lo indiquen. Para ejecutar estos registros debes abrir Command, Terminal (Mac) o PowerShell (Windows) y Cambiar Directorios (cd) a donde está su script dojo.sh; es decir, **Documents> dojo_dir> docker> my-dojo**. Una vez allí, puedes ejecutar los siguientes comandos para abrir registros:
+* R: Dojo es una pieza de software autosuficiente, si no está funcionando correctamente, lo más probable es que los registros te lo indiquen. Para ejecutar estos registros debes abrir Command, Terminal (Mac) o PowerShell (Windows) y Cambiar Directorios (cd) a donde está su script dojo.sh; es decir, `**Documents> dojo_dir> docker> my-dojo**`. Una vez allí, puedes ejecutar los siguientes comandos para abrir registros:
 
-     *  dojo.sh logs - muestra los registros de todos los contenedores
+     *  `dojo.sh logs`- muestra los registros de todos los contenedores
      *  dojo.sh logs bitcoind - muestra los registros de bitcoind
      *  dojo.sh logs db: muestra los registros de la base de datos MySQL
      *  dojo.sh logs tor - muestra los registros de tor
