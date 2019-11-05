@@ -59,21 +59,21 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 ***
 
 * **P: Si Dojo no funciona correctamente, ¿dónde puedo revisar?**
-* R: Dojo es una pieza de software autosuficiente, si no está funcionando correctamente, lo más probable es que los registros te lo indiquen. Para ejecutar estos registros debes abrir Command, Terminal (Mac) o PowerShell (Windows) y Cambiar Directorios (cd) a donde está su script dojo.sh; es decir, `**Documents> dojo_dir> docker> my-dojo**`. Una vez allí, puedes ejecutar los siguientes comandos para abrir registros:
+* R: Dojo es una pieza de software autosuficiente, si no está funcionando correctamente, lo más probable es que los registros te lo indiquen. Para ejecutar estos registros debes abrir Command, Terminal (Mac) o PowerShell (Windows) y Cambiar Directorios (cd) a donde está su script dojo.sh; es decir, `Documents> dojo_dir> docker> my-dojo`. Una vez allí, puedes ejecutar los siguientes comandos para abrir registros:
 
-     *  `dojo.sh logs`- muestra los registros de todos los contenedores
-     *  dojo.sh logs bitcoind - muestra los registros de bitcoind
-     *  dojo.sh logs db: muestra los registros de la base de datos MySQL
-     *  dojo.sh logs tor - muestra los registros de tor
-     *  dojo.sh logs api - muestra los registros de la API REST (nodejs)
-     *  dojo.sh logs tracker - muestra los registros del rastreador (nodejs)
-     *  dojo.sh logs pushtx - muestra los registros de la API pushTx (nodejs)
-     *  dojo.sh logs pushtx-orchest - muestra los registros del Orchestrator (nodejs)
+     *  `dojo.sh logs `- muestra los registros de todos los contenedores
+     *  `dojo.sh logs bitcoind `- muestra los registros de bitcoind
+     *  `dojo.sh logs db `- muestra los registros de la base de datos MySQL
+     *  `dojo.sh logs tor `- muestra los registros de tor
+     *  `dojo.sh logs api `- muestra los registros de la API REST (nodejs)
+     *  `dojo.sh logs tracker `- muestra los registros del rastreador (nodejs)
+     *  `dojo.sh logs pushtx `- muestra los registros de la API pushTx (nodejs)
+     *  `dojo.sh logs pushtx `-orchest - muestra los registros del Orchestrator (nodejs)
 
 ***
 
 * **P: ¿Cómo verifico los errores en los registros de Dojo?**
-* R: Al usar uno de los comandos de la pregunta anterior, puedes agregar lo siguiente al final -d error -n 500, es decir ./dojo.sh logs tracker -d error -n 500
+* R: Al usar uno de los comandos de la pregunta anterior, puedes agregar lo siguiente al final `-d error -n 500`, por ejemplo,` ./dojo.sh logs tracker -d error -n 500`
 
 ***
 
@@ -95,7 +95,7 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 ***
 
 * **P: ¿Qué hago si necesito ayuda?**
-* R: Envía un correo electrónico a [support@samouraiwallet.com](support@samouraiwallet.com), allí te podrán ayudar y analizar tu situación particular. Para agilizar las cosas, puedes incluir una copia de seguridad de soporte en tu correo electrónico. Puedes encontrar esto en configuración> solución de problemas> enviar copia de seguridad al Soporte técnico.
+* R: Envía un correo electrónico a [support@samouraiwallet.com](support@samouraiwallet.com), allí te podrán ayudar y analizar tu situación particular. Para agilizar las cosas, puedes incluir una copia de seguridad de soporte en tu correo electrónico. Puedes encontrar esto en `configuración> solución de problemas> enviar copia de seguridad al Soporte técnico`
 
 ***
 
@@ -142,7 +142,7 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 * **P: ¿Cómo puedo generar múltiples direcciones para recibir fondos?**
 * R: En el ecosistema Samourai hay 3 formas de generar múltiples direcciones:
   * **Via Samourai Wallet**
-    * Puedes usar la calculadora de direcciones en Samourai Wallet en Configuración-> solución de problemas.
+    * Puedes usar la calculadora de direcciones en Samourai Wallet en `Configuración-> solución de problemas`
       * Selecciona el tipo de dirección que deseas.
       * Cambia el índice # para generar múltiples direcciones diferentes
       *¡Asegúrate de no reutilizar direcciones!
@@ -248,7 +248,7 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
     * [Instrucciones de Windows](https://www.torproject.org/download/tor/)
       * Descarga Expert Bundle para Windows y sigue la guía de instalación
       * Instala Tor como un servicio de Windows, simplemente ejecuta el comando: 
-> C:\Tor\tor.exe --service install
+`C:\Tor\tor.exe --service install`
 
 ***
 
