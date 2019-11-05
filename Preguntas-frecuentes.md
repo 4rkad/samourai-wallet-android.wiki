@@ -248,7 +248,7 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
     * [Instrucciones de Windows](https://www.torproject.org/download/tor/)
       * Descarga Expert Bundle para Windows y sigue la guía de instalación
       * Instala Tor como un servicio de Windows, simplemente ejecuta el comando: 
-C: \ Tor \ tor.exe --service install
+> C: \ Tor \ tor.exe --service install
 
 ***
 
