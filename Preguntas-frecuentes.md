@@ -169,10 +169,11 @@ Wiki Samourai en inglés [aquí](https://github.com/PuraVlda/samourai-wallet-and
 ***
 
 * **P: ¿Cuáles son esos métodos post-mix?**
-* R: hay 3 métodos;
-    * Stonewall: es una transacción básica que parece un minicoinjoin en la cadena de bloques
-    * Stonewallx2: es un verdadero mini-coinjoin donde tu amigo te proporciona entradas.
-    * Stowaway: es una transacción especial que se parece a una transacción normal, pero en realidad es un mini-coinjoin conjunto entre tu y tu amigo donde el monto real de la transacción se ofusca en la cadena de bloques.
+* R: hay 3 métodos:
+
+    * **Stonewall**: es una transacción básica que parece un minicoinjoin en la cadena de bloques
+    * **Stonewallx2**: es un verdadero mini-coinjoin donde tu amigo te proporciona entradas.
+    * **Stowaway**: es una transacción especial que se parece a una transacción normal, pero en realidad es un mini-coinjoin conjunto entre tu y tu amigo donde el monto real de la transacción se ofusca en la cadena de bloques.
     * [Más información de Cahoots](https://github.com/PuraVlda/samourai-wallet-android/wiki/Post-Mix-Tools)
 
 ***
